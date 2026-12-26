@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {Group,Vector3} from '../src/engine/index.js';
+import {QUESTS,immersiveReason,stageMilestone,markerTarget,beaconAnchor} from '../src/manor-v1/QuestState.js';
+import {journeyStage} from '../src/manor-v1/JourneyGuide.js';
+import {QuestBeacon} from '../src/manor-v1/QuestBeacon.js';
+const checks=[];function check(name,fn){fn();checks.push(name)}
+const base={birthdayCompleted:false,indoor:false,cardClaimed:false,birthdayNight:false,fireworksCompleted:false,photoAvailable:false,giftDeclined:false};
+check('old photos cannot skip the birthday; declining gift offers time guidance and the stargazing route',()=>{assert.equal(QUESTS[journeyStage({...base,photoAvailable:true})].chapter,0);assert.equal(QUESTS[journeyStage({...base,birthdayCompleted:true,giftDeclined:true})].target,'sky')});
+check('completed saves resume at their real chapter without replaying a milestone',()=>{assert.equal(QUESTS[journeyStage({...base,birthdayCompleted:true,birthdayNight:true,fireworksCompleted:true,photoAvailable:true})].target,null);assert.equal(stageMilestone(null,'wander'),null);assert.equal(stageMilestone('arrival','candles'),null);assert.ok(stageMilestone('sky','photo'));assert.equal(stageMilestone('photo','photo'),null)});
+const cake={id:'cake',x:0,y:1,z:0,floor:0},music={id:'music',x:0,y:5,z:0,floor:1};
+const g={owner:'play',app:{scene:new Group(),player:{position:new Vector3(0,0,2)}},manor:{level:0,interactions:[cake,music]},journey:{quiet:false},walkbook:{currentKey:()=> 'cake'},near:null,cruise:{aboard:false},night:{fireworksActive:false},cinematic:{active:false}};
+check('world target respects floor and distance',()=>{assert.equal(markerTarget(g,'cake'),cake);assert.equal(markerTarget(g,'music'),null);g.app.player.position.z=8;assert.equal(markerTarget(g,'cake'),null);g.near=cake;assert.equal(markerTarget(g,'music'),cake);g.near=null;g.app.player.position.z=2});
+check('prop marker uses real cake and music-box meshes, not interaction centers',()=>{g.manor.cake={position:new Vector3(1,2,3)};assert.deepEqual(beaconAnchor(g,cake),{x:1,y:2,z:3,lift:1.5});delete g.manor.cake;g.manor.musicBoxLid={parent:{position:new Vector3(4,5,6)}};assert.deepEqual(beaconAnchor(g,music),{x:4,y:5,z:6,lift:.85});delete g.manor.musicBoxLid});
+check('panels, quiet walking, film and boat suppress the beacon',()=>{for(const k of ['letter','pause','seat','start']){g.owner=k;assert.equal(markerTarget(g,'cake'),null)}g.owner='play';for(const [o,k]of [[g.journey,'quiet'],[g.cinematic,'active'],[g.night,'fireworksActive'],[g.cruise,'aboard']]){o[k]=true;assert.equal(markerTarget(g,'cake'),null);o[k]=false}g.orientationSuspended=true;assert.equal(markerTarget(g,'cake'),null);g.orientationSuspended=false});
+check('immersion is temporary and pause always exposes controls',()=>{g.cruise.aboard=true;assert.equal(immersiveReason(g),'cruise');g.owner='pause';assert.equal(immersiveReason(g),'');g.owner='play';g.cruise.aboard=false;assert.equal(immersiveReason(g),'');g.owner='letter';assert.equal(immersiveReason(g),'letter');g.owner='play'});
+let time=0,reduced=false;Object.defineProperty(performance,'now',{configurable:true,value:()=>time});globalThis.document={hidden:false};globalThis.matchMedia=()=>({matches:reduced});
+const beacon=new QuestBeacon(g);function tick(){time+=100;beacon.update()}
+check('beacon is world geometry without extra light sources',()=>{tick();tick();assert.equal(beacon.target,cake);assert.equal(beacon.group.visible,true);assert.equal(beacon.mesh.castShadow,false);assert.equal(beacon.group.position.x,cake.x);assert.equal(beacon.material.depthWrite,true)});
+check('pause and hidden time cannot jump beacon animation',()=>{const phase=beacon.phase;g.owner='pause';tick();time+=100000;tick();assert.equal(beacon.phase,phase);g.owner='play';tick();assert.equal(beacon.phase,phase);document.hidden=true;tick();assert.equal(beacon.group.visible,false);document.hidden=false;tick();assert.equal(beacon.phase,phase)});
+check('reduced motion freezes float and rotation; disposal releases only owned geometry',()=>{reduced=true;const before=beacon.phase;tick();assert.equal(beacon.phase,before);const other=new Group();g.app.scene.add(other);beacon.dispose();assert.deepEqual(g.app.scene.children,[other])});
+console.log(JSON.stringify({status:'pass',checks:checks.length,names:checks},null,2));

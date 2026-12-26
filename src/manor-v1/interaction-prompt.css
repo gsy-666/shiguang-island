@@ -1,0 +1,23 @@
+/* A nearby action lives beside the character, apart from optional quest copy. */
+#birthday-ui.manor-ui #interaction-prompt{position:absolute;top:54%;right:clamp(24px,8vw,130px);width:310px;max-width:calc(100vw - 40px);z-index:61;pointer-events:none;filter:drop-shadow(0 4px 12px #16151530)}
+#birthday-ui.manor-ui #interaction-prompt[hidden]{display:none}
+#birthday-ui #interaction-prompt .interaction-heading{display:flex;align-items:center;gap:9px;padding:0 12px 8px;color:#fff2d6;text-shadow:0 1px 3px #151b20,0 0 9px #151b20;font-size:12px;letter-spacing:.06em}
+#birthday-ui #interaction-prompt .interaction-object-icon{display:block;width:25px;height:25px;color:#f3d291;flex-shrink:0}
+#birthday-ui #interaction-prompt svg{width:100%;height:100%}
+#birthday-ui #interaction-prompt .interaction-ready{margin-left:auto;color:#f1dbb1;font-size:10px;letter-spacing:.08em}
+#birthday-ui.manor-ui #interaction-prompt button{display:flex;align-items:center;gap:13px;position:relative;width:100%;min-height:62px;padding:10px 16px 10px 11px;margin:0;border:1px solid #e6d2a957;border-left:3px solid #f0d397;border-radius:5px;background:linear-gradient(105deg,#282832e8,#282832bf 72%,#28283270);backdrop-filter:blur(5px);color:#fff5de;box-shadow:0 5px 18px #17171825;pointer-events:auto;text-align:left;font:500 16px/1.45 'Microsoft Yahei',system-ui,sans-serif;text-shadow:0 1px 3px #14141b;transition:background .15s,border-color .15s,transform .15s;animation:interaction-arrive .2s ease-out}
+#birthday-ui.manor-ui #interaction-prompt button:hover{background:linear-gradient(105deg,#514a3af2,#34303bd9);border-color:#ffe1a6;transform:translateX(-3px)}
+#birthday-ui.manor-ui #interaction-prompt button:active{transform:translateX(-1px) scale(.985)}
+#birthday-ui.manor-ui #interaction-prompt button:focus-visible{outline:2px solid #fff0c9;outline-offset:4px}
+#birthday-ui #interaction-prompt kbd{display:grid;place-items:center;flex:0 0 36px;height:36px;border:1px solid #fff8e8;border-radius:5px;color:#282735;background:linear-gradient(#fffaf0,#dfd3bb);box-shadow:0 3px 0 #958875,0 4px 9px #0003;font:600 21px/1 Georgia,serif;text-shadow:none}
+#birthday-ui #interaction-prompt .interaction-chevron{margin-left:auto;padding-left:6px;font:27px/1 Georgia,serif;color:#f3d69e}
+#birthday-ui.manor-ui #interaction-prompt .interaction-secondary{min-height:47px;font-size:13px;margin-top:6px;border-left-color:#ddccb37d;background:linear-gradient(105deg,#282832bb,#28283280);padding-top:7px;padding-bottom:7px}
+#birthday-ui #interaction-prompt .interaction-secondary kbd{flex-basis:28px;height:28px;font-size:16px}
+#birthday-ui.manor-ui #hint{bottom:70px}
+#birthday-ui.manor-ui #interact:disabled{opacity:.35}
+#birthday-ui.manor-ui #interact:not(:disabled){border-color:#f4d9a0;box-shadow:0 0 0 2px #f4d9a040}
+@keyframes interaction-arrive{from{opacity:0;transform:translateX(9px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:980px){#birthday-ui.manor-ui #interaction-prompt{right:22px;width:280px}#birthday-ui.manor-ui #interaction-prompt button{font-size:15px}}
+@media(max-height:540px),(pointer:coarse){#birthday-ui.manor-ui #interaction-prompt{top:auto;bottom:132px;right:18px;width:268px}#birthday-ui.manor-ui #interaction-prompt button{min-height:50px;font-size:14px;padding:7px 12px 7px 9px;gap:10px}#birthday-ui #interaction-prompt kbd{height:30px;flex-basis:30px;font-size:18px}#birthday-ui #interaction-prompt .interaction-heading{padding-bottom:5px;font-size:11px}#birthday-ui #interaction-prompt .interaction-object-icon{width:21px;height:21px}}
+@media(pointer:coarse){#birthday-ui #interaction-prompt kbd{font-size:0}#birthday-ui #interaction-prompt kbd:after{content:'点按';font:10px/1.2 'Microsoft Yahei',sans-serif}#birthday-ui.manor-ui #interact{max-width:140px}#birthday-ui.manor-ui.manor-fireworks #interaction-prompt{bottom:180px}}
+@media(prefers-reduced-motion:reduce){#birthday-ui.manor-ui #interaction-prompt button{animation:none;transition:none}}

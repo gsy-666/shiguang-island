@@ -1,0 +1,72 @@
+/* No new image/font payload. Paper, metal and touch responses share the palette. */
+#birthday-ui.manor-ui button{transition:background-color .16s,box-shadow .16s;min-height:44px}
+#birthday-ui.manor-ui button:active:not(:disabled){box-shadow:inset 0 2px 8px #07181480}
+#birthday-ui.manor-ui button:focus-visible{outline:2px solid #f4ddb0;outline-offset:3px}
+#birthday-ui.manor-ui #panel.ritual-panel{width:330px;right:18px;left:auto;top:110px;transform:none;max-height:calc(100dvh - 130px);background:linear-gradient(155deg,#293c35ee,#292921f5);border-color:#e2c18a;padding:20px}
+.ritual-panel .ritual-candles{display:flex;gap:6px;margin:16px 0}
+#birthday-ui .ritual-panel .ritual-candles button{flex:1;margin:0;padding:10px 4px;font-size:12px;display:grid;justify-items:center;gap:10px;color:#f3e4c7}
+.tiny-candle{display:block;position:relative;width:9px;height:22px;background:linear-gradient(90deg,#709182,#b1c4a4,#658a79);border-radius:3px}
+.tiny-candle:before{content:'';position:absolute;width:2px;height:5px;left:4px;top:-5px;background:#302c25}
+.tiny-candle.lit:after{content:'';position:absolute;width:7px;height:13px;left:1px;top:-15px;background:#ffdc91;border-radius:70% 35% 60% 45%;box-shadow:0 0 15px #efb95c}
+#birthday-ui .ritual-panel .ritual-hold{position:relative;overflow:hidden;min-height:48px;isolation:isolate;margin:0}
+.ritual-hold i{position:absolute;inset:0 auto 0 0;width:var(--wish-progress,0%);background:#d0a35d66;z-index:-1}
+#birthday-ui .ritual-panel .ritual-actions{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:10px}
+#birthday-ui .ritual-panel .ritual-actions button{margin:0;padding:8px 4px;font-size:12px}
+#birthday-ui .ritual-panel .ritual-note{font-size:11px;margin:8px 0 0;color:#d5c7ab}
+#birthday-ui.manor-ui #panel.memorial-book-panel{background:linear-gradient(125deg,#283e36f5,#263331f5);border-color:#c6b588;padding:18px;touch-action:pan-y;overscroll-behavior:contain}
+.memorial-book{display:grid;grid-template-columns:1fr 1fr;border:1px solid #cebc9460;border-radius:8px;overflow:hidden;margin:14px 0;background:#f4eddc;color:#314e44}
+.memorial-book article{padding:22px;position:relative}
+.memorial-book article+article{border-left:1px solid #bda67c;box-shadow:inset 9px 0 12px -12px #48361f}
+#birthday-ui .memorial-book p{font-size:13px;line-height:1.8}
+#birthday-ui .memorial-book small{font-size:10px;letter-spacing:1px;color:#6d765c}
+.memorial-book h3{font:500 23px Georgia,serif;margin:12px 0}
+.book-seal{font-size:44px;color:#a78651;line-height:1.3}
+.memory-marks{border-top:1px solid #c0b292;margin-top:14px;padding-top:12px;display:grid;gap:6px;font-size:11px;color:#687958}
+.book-photo .memorial-thumb{object-fit:contain;background:#e4dcc8;border:6px solid #fff8eb;box-shadow:0 4px 12px #342a1822;box-sizing:border-box;max-height:210px}
+.book-notes{border-top:1px solid #d7c3964d;padding-top:10px}
+#birthday-ui .book-notes .manor-actions{margin:6px 0 12px}
+#birthday-ui.manor-ui #panel.memorial-album-panel{display:block;text-align:center;background:#edf0e4;color:#31544b;max-height:calc(100dvh - 90px);top:50%;transform:translate(-50%,-50%)}
+#birthday-ui .memorial-album-panel>small{color:#6b785f}
+.album-page{background:#fbf8ef;padding:12px;box-shadow:0 3px 18px #283a3622;border-radius:2px}
+#birthday-ui .album-page .memorial-export{max-height:42dvh;max-width:100%;margin:auto}
+#birthday-ui .album-page p{font-size:11px;margin:6px 0 0;color:#748273}
+.album-navigation{display:flex;align-items:center;justify-content:center;gap:16px;margin:10px 0 4px;font-size:12px}
+#birthday-ui .memorial-album-panel>.manor-actions{justify-content:center;margin:4px 0}
+.photo-composition{position:fixed;inset:0;z-index:49;pointer-events:none}
+.photo-composition[hidden]{display:none}
+.photo-drag{position:absolute;inset:0;pointer-events:auto;touch-action:none;cursor:grab}
+.photo-frame{position:fixed;box-sizing:border-box;border:1px solid #ffffff55;pointer-events:none;z-index:1;outline:100vmax solid #061a2255;outline-offset:0}
+.photo-frame>i{position:absolute;width:23px;height:23px;border:2px solid #f3eed7}
+.photo-frame>i:nth-child(1){left:8px;top:8px;border-right:0;border-bottom:0}.photo-frame>i:nth-child(2){right:8px;top:8px;border-left:0;border-bottom:0}.photo-frame>i:nth-child(3){right:8px;bottom:8px;border-left:0;border-top:0}.photo-frame>i:nth-child(4){left:8px;bottom:8px;border-right:0;border-top:0}
+.photo-frame>span{position:absolute;left:50%;top:82px;transform:translateX(-50%);font:12px system-ui;color:#fff2d4;text-shadow:0 2px 6px #000;white-space:nowrap}
+.photo-frame[data-frame=paper]{border:8px solid #efe6d1}.photo-frame[data-frame=night]{border:8px solid #193c51}
+#birthday-ui.manor-ui #panel.photo-compose-panel{left:50%;right:auto;top:auto;bottom:12px;transform:translateX(-50%);width:min(950px,calc(100vw - 24px));padding:10px 12px;background:#1a302de8;max-height:40dvh;border-radius:12px}
+.photo-compose-panel>small{display:block;margin-bottom:5px;font-size:10px;letter-spacing:1px}
+.photo-toolbar{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.photo-choices{display:flex;gap:4px;flex:1}
+#birthday-ui .photo-toolbar button{padding:8px 10px;margin:0;font-size:12px;white-space:nowrap;flex:1;min-height:44px}
+#birthday-ui .photo-toolbar .photo-shutter{background:#d3b17c;color:#213c35;font-weight:600}
+#birthday-ui.is-composing #route,#birthday-ui.is-composing footer,#birthday-ui.is-composing #hint{visibility:hidden}
+@media(orientation:landscape) and (max-height:540px){
+ #birthday-ui.manor-ui #panel.ritual-panel{top:64px;width:300px;max-height:calc(100dvh - 78px);padding:10px 12px}
+ #birthday-ui .ritual-panel h2{font-size:20px;margin:3px 0}#birthday-ui .ritual-panel p{font-size:12px;margin:4px 0;line-height:1.4}
+ #birthday-ui .ritual-panel .ritual-candles{margin:12px 0 6px}#birthday-ui .ritual-panel .ritual-candles button{padding:8px 4px;gap:5px}
+ #birthday-ui .ritual-panel .ritual-actions{margin-top:6px}
+ #birthday-ui.manor-ui #panel.photo-compose-panel{padding:6px 8px;bottom:8px;max-height:40dvh}
+ #birthday-ui.manor-ui #panel.memorial-book-panel{padding:10px 14px}
+ .memorial-book{margin:7px 0}.memorial-book article{padding:12px}.memorial-book h3{font-size:18px;margin:6px 0}.book-seal{font-size:28px}.memory-marks{margin-top:7px;padding-top:6px}
+ #birthday-ui .memorial-book p{font-size:12px;margin:6px 0}.book-photo .memorial-thumb{max-height:115px}
+ #birthday-ui.manor-ui #panel.memorial-album-panel{top:64px;transform:translateX(-50%);max-height:calc(100dvh - 80px);display:grid;grid-template-columns:1fr minmax(200px,280px);gap:4px 12px;padding:10px}
+ .memorial-album-panel .album-page{grid-column:1;grid-row:1 / 5;padding:8px}.memorial-album-panel>small,.memorial-album-panel>h2,.memorial-album-panel>.album-navigation,.memorial-album-panel>.manor-actions{grid-column:2}
+ #birthday-ui .album-page .memorial-export{max-height:calc(100dvh - 140px)}
+}
+@media(orientation:landscape) and (max-height:360px){
+ #birthday-ui.manor-ui #panel.ritual-panel{width:255px;right:12px;padding:8px 10px}
+ #birthday-ui .ritual-panel h2{font-size:18px}#birthday-ui .ritual-panel .ritual-candles{margin:8px 0 4px}#birthday-ui .ritual-panel .ritual-candles button{min-height:44px;padding:3px;font-size:10px;gap:2px}
+ #birthday-ui .ritual-panel .ritual-actions{grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:3px;margin-top:4px}#birthday-ui .ritual-panel .ritual-actions button{font-size:10px;padding:4px;min-height:44px}
+ #birthday-ui.manor-ui .ritual-panel .ritual-note,#birthday-ui.manor-ui .ritual-panel>small{display:none}
+ #birthday-ui.manor-ui .ritual-panel #hold-wish{height:44px;min-height:44px;font-size:12px}
+ #birthday-ui .photo-toolbar button{padding:4px;font-size:10px}.photo-choices{flex-basis:100%}
+ .photo-compose-panel>small{display:none}
+}
+@media(prefers-reduced-motion:reduce){#birthday-ui.manor-ui button{transition:none}}

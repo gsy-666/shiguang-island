@@ -1,0 +1,11 @@
+#birthday-ui #seated-look-surface{position:fixed;inset:0;z-index:64;pointer-events:auto;touch-action:none;cursor:grab;outline:none}
+#birthday-ui #seated-look-surface[hidden]{display:none!important}
+#birthday-ui #seated-look-surface.is-dragging{cursor:grabbing}
+#birthday-ui.manor-ui:has(#panel.seat-look-panel:not([hidden]))::before{background:linear-gradient(0deg,#1019238c,transparent 32%);pointer-events:none}
+#birthday-ui.manor-ui #panel.seat-look-panel:not(.island-walkbook-panel){left:auto;right:clamp(20px,4vw,64px);top:auto;bottom:clamp(24px,5vh,50px);width:min(350px,calc(100vw - 40px));max-height:55dvh;padding:0;margin:0;overflow:visible;pointer-events:none;text-shadow:0 1px 5px #111e2a,0 0 18px #111e2a}
+#birthday-ui.manor-ui #panel.seat-look-panel h2{font-size:24px;margin:5px 0 8px}
+#birthday-ui.manor-ui #panel.seat-look-panel p{font-size:13px;line-height:1.9;margin:5px 0 12px}
+#birthday-ui.manor-ui #panel.seat-look-panel button{pointer-events:auto;min-height:44px;padding:8px 2px;margin-right:20px}
+#birthday-ui.manor-ui #panel .seated-look-hint{display:block;font-size:12px;line-height:1.9;letter-spacing:.03em;color:#f0dfbe}
+#birthday-ui.manor-seated-looking>header,#birthday-ui.manor-seated-looking>#route,#birthday-ui.manor-seated-looking>footer{visibility:hidden}
+@media(max-height:500px){#birthday-ui.manor-ui #panel.seat-look-panel:not(.island-walkbook-panel){right:20px;bottom:14px;width:310px}#birthday-ui.manor-ui #panel.seat-look-panel h2{font-size:20px;margin:3px 0}#birthday-ui.manor-ui #panel.seat-look-panel p{margin:3px 0}}

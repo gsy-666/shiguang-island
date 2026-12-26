@@ -1,0 +1,124 @@
+#birthday-ui #walk-navigation[hidden],#birthday-ui #chapter-handoff[hidden]{display:none}
+#birthday-ui #walk-navigation{display:flex;gap:9px;align-items:center;max-width:260px;padding-top:9px;margin-top:7px;border-top:1px solid #e4c58b44;font-size:11px;line-height:1.6;color:#f9dc9b}
+#birthday-ui .walk-arrow{display:inline-block;flex:0 0 19px;font:25px/1 Georgia,serif;text-align:center;transform-origin:center}
+#birthday-ui #chapter-handoff{position:absolute;left:50%;bottom:100px;transform:translateX(-50%);width:min(410px,calc(100% - 40px));box-sizing:border-box;z-index:64;pointer-events:auto;background:#263d36f5;border:1px solid #d3b78588;border-radius:12px;padding:17px 20px;box-shadow:0 8px 30px #0003}
+#birthday-ui #chapter-handoff small{color:#d3b785;font-size:10px}#birthday-ui #chapter-handoff h2{font-size:20px;font-weight:500;margin:5px 0}#birthday-ui #chapter-handoff p{font-size:12px;line-height:1.7;margin:5px 0 13px;color:#f0e5cf}#birthday-ui #chapter-handoff>div{display:flex;gap:8px}#birthday-ui #chapter-handoff button{font-size:12px;min-height:44px;padding:8px 12px}
+#birthday-ui #start .walk-return{font-size:12px;line-height:1.6;color:#687e6f;border-top:1px solid #8c9a8044;padding-top:10px}
+
+/* A printed coastal atlas, with an editorial index on the facing page. */
+#birthday-ui.manor-ui #panel.island-walkbook-panel{
+ --atlas-ink:#354c42;--atlas-muted:#77775e;--atlas-rule:#b6a77e66;--atlas-gold:#9b773a;
+ left:50%;right:auto;top:3dvh;transform:translateX(-50%);width:min(1140px,94vw);max-width:none;height:min(800px,94dvh);max-height:94dvh;
+ display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:18px;overflow:hidden;box-sizing:border-box;padding:26px 30px 18px;
+ border:1px solid #bdb08a;border-radius:3px;color:var(--atlas-ink);
+ background:repeating-linear-gradient(4deg,#85744403 0 1px,transparent 1px 4px),radial-gradient(ellipse at 14% 18%,#fffdf0,transparent 65%),#ede6d2;
+ box-shadow:0 24px 90px #001a21a0,0 0 0 100vmax #12292380,inset 0 0 55px #a3884e14;
+}
+#birthday-ui.manor-ui #panel.island-walkbook-panel[hidden]{display:none}
+#birthday-ui #panel.island-walkbook-panel:before{content:'';position:absolute;inset:7px;border:1px solid #b5a37755;pointer-events:none}
+#birthday-ui #panel .walkbook-heading{display:flex;align-items:center;gap:30px;padding:0 0 16px;border-bottom:1px solid var(--atlas-rule)}
+#birthday-ui #panel .atlas-heading-copy{flex:1}
+#birthday-ui #panel .walkbook-heading small{font-size:10px;color:#806f49;letter-spacing:.18em}
+#birthday-ui #panel .walkbook-heading small span{font:9px Georgia,serif;letter-spacing:.18em;margin-left:8px}
+#birthday-ui #panel .walkbook-heading h2{display:flex;align-items:center;gap:15px;font:30px/1.2 'STSong','Songti SC','SimSun',serif;letter-spacing:.15em;color:#2f4539;margin:8px 0 0}
+#birthday-ui #panel .atlas-title-seal{font:11px/1 'STSong','SimSun',serif;letter-spacing:2px;color:#9d5b42;border:1px solid #a46a50;padding:5px 3px 5px 5px;transform:rotate(-5deg)}
+#birthday-ui #panel .walkbook-heading>p{font:12px/1.9 'STSong','SimSun',serif;letter-spacing:.12em;color:#827c62;margin:0 18px 0 0}
+#birthday-ui #panel .walkbook-heading>button{display:flex;gap:10px;align-items:center;align-self:flex-start;margin:0;padding:4px 0 4px 12px;min-height:34px;border:0;border-radius:0;background:none;color:#6d745e;font-size:11px}
+#birthday-ui #panel .walkbook-heading>button:hover{color:#3a5141}
+#birthday-ui #panel .walkbook-heading>button>span:last-child{font:25px/1 Georgia;color:#667561}
+#birthday-ui #panel .walkbook-heading kbd{font:10px Georgia;border:1px solid #a99a7580;padding:1px 4px}
+#birthday-ui #panel .walkbook-spread{display:grid;grid-template-columns:minmax(0,1fr) 278px;gap:26px;min-height:0}
+#birthday-ui #panel .walkbook-map{min-height:0;min-width:0;display:flex;flex-direction:column}
+#birthday-ui #panel .atlas-map-sheet{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+#birthday-ui #panel .island-atlas{display:block;width:100%;height:100%;max-height:100%;overflow:visible}
+#birthday-ui #panel .island-atlas text{font-family:'STSong','Songti SC','SimSun',serif;fill:#4c6553}
+#birthday-ui #panel .island-atlas .atlas-label{font-size:17px;letter-spacing:.06em;paint-order:stroke;stroke:#e8e5ce;stroke-width:3;stroke-linejoin:round}
+#birthday-ui #panel .island-atlas .atlas-subtitle{font:11px 'Microsoft YaHei',sans-serif;fill:#72816a;letter-spacing:.07em}
+#birthday-ui #panel .island-atlas .atlas-number{font:9px Georgia,serif;fill:#faf2d7;letter-spacing:0}
+#birthday-ui #panel .atlas-place>circle{fill:#667b60;stroke:#f2e7c9;stroke-width:1.5}
+#birthday-ui #panel .atlas-leader{fill:none;stroke:#8a9274;stroke-width:.8}
+#birthday-ui #panel .atlas-path-bed{stroke:#f1e8d0;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#birthday-ui #panel .atlas-path{stroke:#a4a085;stroke-width:1.1;fill:none;stroke-dasharray:3 3;stroke-linecap:round}
+#birthday-ui #panel .atlas-interior{stroke:#75836a;stroke-width:1;fill:none;opacity:.38;stroke-dasharray:2 3}
+#birthday-ui #panel .atlas-route-bed{fill:none;stroke:#f6e9c8;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
+#birthday-ui #panel .atlas-route{fill:none;stroke:#ac803c;stroke-width:2.7;stroke-linejoin:round;stroke-linecap:round}
+#birthday-ui #panel .atlas-destination{fill:none;stroke:#aa7836;stroke-width:1.4}
+#birthday-ui #panel .atlas-you{fill:#426d80;stroke:#f9f0d9;stroke-width:1.5}
+#birthday-ui #panel .atlas-you .atlas-you-halo{fill:#48778722;stroke:#49768b;stroke-width:1}
+#birthday-ui #panel .atlas-you path{fill:#426d80;stroke:none}
+#birthday-ui #panel .atlas-compass text{font:12px Georgia,serif;fill:#637b65;stroke:none}
+#birthday-ui #panel .atlas-sea-title text{font-size:24px;letter-spacing:.2em;fill:#6c8674}
+#birthday-ui #panel .atlas-sea-title .atlas-subtitle{font-size:12px;letter-spacing:.25em}
+#birthday-ui #panel .atlas-sea-title path{fill:none;stroke:#79917c;stroke-width:.7;opacity:.7}
+#birthday-ui #panel .atlas-coast-label{font-size:11px;letter-spacing:.24em;fill:#8a8e70}
+#birthday-ui #panel .atlas-cartouche{fill:none;stroke:#8b9779;stroke-width:.7}
+#birthday-ui #panel .atlas-cartouche text{font-size:13px;stroke:none;letter-spacing:.14em}
+#birthday-ui #panel .atlas-cartouche .atlas-subtitle{font-size:10px;letter-spacing:.1em}
+#birthday-ui #panel .atlas-coordinates text{font:8px Georgia,serif;letter-spacing:.18em;fill:#788b73}
+#birthday-ui #panel .atlas-map-legend{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px 18px;padding-top:11px;font-size:11px;color:#6d775f}
+#birthday-ui #panel .atlas-map-legend>span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+#birthday-ui #panel .atlas-map-legend small{font-size:9px;letter-spacing:0;color:#84846c;margin-left:auto}
+#birthday-ui #panel .atlas-map-legend i{display:inline-block;width:7px;height:7px}
+#birthday-ui #panel .atlas-key-you{border-radius:50%;background:#426d80;box-shadow:0 0 0 3px #426d8020}
+#birthday-ui #panel .atlas-map-legend .atlas-key-route{width:17px;height:2px;background:#ac803c}
+#birthday-ui #panel .atlas-key-target{border:1px solid #ac803c;transform:rotate(45deg)}
+#birthday-ui #panel .walkbook-index{display:flex;flex-direction:column;min-height:0;padding-left:24px;border-left:1px solid var(--atlas-rule)}
+#birthday-ui #panel .quest-journal-current{padding:0 0 14px;margin:0;border:0;border-bottom:1px solid var(--atlas-rule);background:none}
+#birthday-ui #panel .quest-journal-current>small{display:block;font-size:10px;color:#96733e;letter-spacing:.06em}
+#birthday-ui #panel .quest-journal-current>small:before{content:'◇';margin-right:6px}
+#birthday-ui #panel .quest-journal-current strong{display:block;font:21px/1.4 'STSong','Songti SC','SimSun',serif;letter-spacing:.03em;margin:7px 0;color:#344d3f;text-wrap:balance}
+#birthday-ui #panel .quest-journal-current p{font-size:11px;line-height:1.7;margin:0 0 11px;color:#78795f}
+#birthday-ui #panel .quest-journal-current button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:36px;box-sizing:border-box;background:#365649;color:#f6e9ca;border:1px solid #355448;outline:1px solid #9f926338;outline-offset:3px;border-radius:1px;padding:7px 12px;font-size:11px;letter-spacing:.08em;margin:0}
+#birthday-ui #panel .quest-journal-current button:hover{background:#456653}
+#birthday-ui #panel .quest-journal-current button span{font-size:16px}
+#birthday-ui #panel .atlas-index-heading{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:15px 0 7px;font:14px 'STSong','SimSun',serif;letter-spacing:.1em;color:#58644e}
+#birthday-ui #panel .atlas-index-heading small{font:9px 'Microsoft YaHei',sans-serif;letter-spacing:0;color:#8a8266}
+#birthday-ui #panel .walkbook-places{min-height:80px;flex:1;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b0a584 transparent;padding-right:5px}
+#birthday-ui #panel .walkbook-places button{position:relative;display:flex;align-items:center;gap:11px;width:100%;box-sizing:border-box;text-align:left;margin:0;padding:9px 5px;border:0;border-bottom:1px solid #b6a77e33;border-radius:0;background:none;color:#415543;transition:background .15s ease}
+#birthday-ui #panel .walkbook-places button:hover{background:#cfc5a536}
+#birthday-ui #panel .walkbook-places button[aria-pressed=true]{background:linear-gradient(90deg,#d2c09850,transparent)}
+#birthday-ui #panel .walk-place-number{align-self:flex-start;flex:0 0 20px;font:15px/1.7 Georgia,serif;color:#9a8559}
+#birthday-ui #panel .walk-place-copy{flex:1;min-width:0}
+#birthday-ui #panel .walkbook-places strong{display:block;font:15px/1.5 'STSong','Songti SC','SimSun',serif;letter-spacing:.03em;font-weight:600}
+#birthday-ui #panel .walkbook-places small{display:block;margin-top:2px;font-size:10px;line-height:1.4;letter-spacing:.04em;color:#838067}
+#birthday-ui #panel .quest-place-kind{font:9px 'Microsoft YaHei',sans-serif;letter-spacing:0;color:#8e7444;border:1px solid #a58d5855;padding:1px 3px;margin-left:7px;vertical-align:2px}
+#birthday-ui #panel .walk-place-go{flex:0 0 12px;font-size:16px;color:#a08b5e}
+#birthday-ui #panel .walk-unpin{display:block;width:100%;border:0;border-top:1px solid var(--atlas-rule);border-radius:0;background:none;color:#637059;padding:11px 0 0;margin:7px 0 0;font-size:11px;text-align:left;min-height:32px}
+#birthday-ui #panel .walk-unpin:hover{color:#3b5540;background:none;text-decoration:underline}
+#birthday-ui #panel .walk-unpin span{color:#8c876c;font-size:10px}
+#birthday-ui #panel.island-walkbook-panel button:focus-visible{outline:2px solid #4d7786;outline-offset:-2px}
+#birthday-ui #panel .walkbook-marks{display:flex;align-items:center;gap:12px;min-width:0;padding-top:12px;border-top:1px solid var(--atlas-rule);font-size:10px;color:#77795e}
+#birthday-ui #panel .walkbook-marks>small{flex:none;font:12px 'STSong','SimSun',serif;letter-spacing:.1em;color:#697154}
+#birthday-ui #panel .atlas-keepsake-icon{font:27px/1 Georgia;color:#9d8c60}
+#birthday-ui #panel .walkbook-marks>div{display:flex;flex:1;flex-wrap:wrap;gap:5px 12px;min-width:0}
+#birthday-ui #panel .walkbook-marks>div>span{font-size:10px;color:#8a7352}
+#birthday-ui #panel .walkbook-marks>div>span:before{content:'·';margin-right:5px}
+#birthday-ui #panel .walkbook-marks p{font:11px/1.5 'STSong','SimSun',serif;letter-spacing:.06em;margin:0;color:#888169}
+#birthday-ui #panel .atlas-folio{font:8px Georgia,serif;letter-spacing:.15em;white-space:nowrap;color:#a29473}
+@media(max-width:1000px){
+ #birthday-ui.manor-ui #panel.island-walkbook-panel{padding:22px 22px 16px;gap:14px}
+ #birthday-ui #panel .walkbook-spread{grid-template-columns:minmax(0,1fr) 243px;gap:17px}
+ #birthday-ui #panel .walkbook-index{padding-left:17px}
+ #birthday-ui #panel .walkbook-heading>p{display:none}
+ #birthday-ui #panel .atlas-map-legend{gap:8px 12px}
+ #birthday-ui #panel .atlas-map-legend small{width:100%;text-align:center;margin:0}
+ #birthday-ui #panel .atlas-folio{display:none}
+}
+@media(max-width:640px),(max-height:540px){
+ #birthday-ui.manor-ui #panel.island-walkbook-panel{display:block;height:auto;max-height:94dvh;overflow:auto;padding:20px}
+ #birthday-ui #panel .walkbook-spread{display:block;padding-top:16px}
+ #birthday-ui #panel .atlas-map-sheet{height:auto;aspect-ratio:760/550}
+ #birthday-ui #panel .walkbook-map{max-width:620px;margin:0 auto 22px}
+ #birthday-ui #panel .walkbook-index{padding:0;border:0}
+ #birthday-ui #panel .walkbook-places{max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;padding:0}
+ #birthday-ui #panel .quest-journal-current{padding-bottom:17px}
+ #birthday-ui #panel .walkbook-marks{margin-top:18px}
+ #birthday-ui #panel .walkbook-heading{gap:10px}
+ #birthday-ui #panel .walkbook-heading h2{font-size:26px}
+ #birthday-ui #panel .walkbook-heading small span,#birthday-ui #panel .walkbook-heading>button>span:first-child{display:none}
+ #birthday-ui #panel .walkbook-heading>button{padding-left:5px}
+ #birthday-ui #panel .atlas-map-legend small{width:auto;margin-left:auto}
+}
+@media(max-width:400px){#birthday-ui #panel .walkbook-places{grid-template-columns:1fr}#birthday-ui #panel .walkbook-marks{align-items:flex-start}#birthday-ui #panel .atlas-map-legend small{width:100%;margin:0}}
+@media(max-height:540px){#birthday-ui #chapter-handoff{bottom:100px;padding:10px 14px;width:320px}#birthday-ui #chapter-handoff p{margin-bottom:7px}#birthday-ui #walk-navigation{max-width:230px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){#birthday-ui #panel .walkbook-places button{transition:none}}

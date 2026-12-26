@@ -1,0 +1,22 @@
+{
+  "birthday/traveler.glb": {
+    "rawBytes": 3941524,
+    "rawSha256": "ef04907621a13b42ba818aee11efd222b3036b8e1b67579ea03af33e5494c7be"
+  },
+  "models/characters/joe.glb": {
+    "rawBytes": 4743204,
+    "rawSha256": "da3efce5a452d3c17f40b8d33bf449f565c0a6bef93602dc3e74364fb64081ca"
+  },
+  "models/characters/joe-entry-v1.glb": {
+    "rawBytes": 3184240,
+    "rawSha256": "1ed814162c98ad860383b966defdcfa77b753f93b27958b779d5c22190fe73ff"
+  },
+  "models/characters/marta.glb": {
+    "rawBytes": 5507076,
+    "rawSha256": "2b5eb048c75d37a6815cfc2770ca87dcaba1729b72779f1557c4f4d13b3ba75a"
+  },
+  "models/props/props.bin": {
+    "rawBytes": 1988532,
+    "rawSha256": "f6dbe1c53a94a330f1aae852964aec1d8e4bcd57b04b145df9b1552aa899d486"
+  }
+}

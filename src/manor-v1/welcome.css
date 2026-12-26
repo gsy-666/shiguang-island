@@ -1,0 +1,42 @@
+#birthday-ui #first-walk-tip[hidden],#birthday-ui #today-invitation[hidden]{display:none}
+#birthday-ui.manor-ui #start.island-invitation{max-width:630px;width:calc(100vw - 48px);box-sizing:border-box;padding:30px 38px;background:#f4eddddF;border-color:#e8d9b7;box-shadow:0 18px 75px #092e4160}
+#birthday-ui .arrival-seal{float:right;width:68px;height:68px;margin:-9px -12px 5px 15px;opacity:.7}#birthday-ui .arrival-seal svg{fill:none;stroke:#8d794c;stroke-width:1.5}
+#birthday-ui #start.island-invitation>small{font-size:11px;letter-spacing:.17em;color:#8b784f}#birthday-ui #start.island-invitation h2{font-size:31px;line-height:1.5;margin:14px 0 16px}#birthday-ui #start.island-invitation p{font-size:14px;line-height:1.85}
+#birthday-ui.manor-ui #start.island-invitation .arrival-dedication{margin:0 0 23px;color:#e4c493;font:400 15px/1.8 'Songti SC','SimSun',Georgia,serif;letter-spacing:.1em}
+#birthday-ui.manor-ui #start .arrival-seal svg{overflow:visible;filter:drop-shadow(0 0 6px #efc56a26);stroke-width:1.4}
+#birthday-ui .arrival-chapters{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #cabc994d;padding:17px 0 20px;margin-top:18px;font-size:12px;color:#69765f}#birthday-ui .arrival-chapters b{font:italic 16px Georgia,serif;color:#9b8253;margin-right:5px}#birthday-ui #start.island-invitation #begin{width:100%;min-height:48px}
+#birthday-ui #first-walk-tip{max-width:264px;margin-top:12px;padding-top:11px;border-top:1px solid #d5bb8255;color:#f5ead1}#birthday-ui #first-walk-tip>small{display:block;font-size:10px;color:#d7be8c}#birthday-ui #first-walk-tip strong{display:block;margin-top:4px;font-size:13px;font-weight:500}#birthday-ui #first-walk-tip p{font-size:11px;line-height:1.7;margin:5px 0 7px}#birthday-ui #first-walk-tip button{background:transparent;border:0;border-bottom:1px solid #d9c99e66;border-radius:0;font-size:10px;padding:6px 0;color:#d9d5c1;min-height:32px}
+#birthday-ui #first-walk-help{margin-left:8px;font-size:13px}
+#birthday-ui #today-invitation{position:absolute;z-index:63;left:50%;bottom:105px;transform:translateX(-50%);width:min(440px,calc(100vw - 36px));box-sizing:border-box;pointer-events:auto;background:#f2e9d8f5;color:#355747;border:1px solid #d9c49c;border-radius:12px;padding:20px 24px;box-shadow:0 12px 45px #0c243e55}#birthday-ui #today-invitation small{color:#8f7950;font-size:10px;letter-spacing:.14em}#birthday-ui #today-invitation h2{font:500 23px/1.4 Georgia,'Microsoft Yahei',serif;margin:6px 0}#birthday-ui #today-invitation p{font-size:12px;line-height:1.8;margin:5px 0 15px}#birthday-ui #today-invitation>div{display:flex;gap:8px}#birthday-ui #today-invitation button{min-height:44px;font-size:12px;padding:8px 12px;background:#355b4d}#birthday-ui #today-later{background:transparent!important;color:#506550;border-color:#a9ad9555}
+#birthday-ui #panel.today-postcard-panel .memorial-export{display:block;max-height:57vh;width:auto;max-width:100%;margin:0 auto;object-fit:contain;box-shadow:0 4px 24px #162d3833}#birthday-ui #panel.today-postcard-panel h2{font-size:23px;margin:6px 0 12px}#birthday-ui #panel.today-postcard-panel>p{font-size:12px;margin:10px 0}
+#birthday-ui .book-today{margin:15px 0;padding:15px 0;border-top:1px solid #baaa7866;border-bottom:1px solid #baaa7833}#birthday-ui .book-today h3{margin:3px 0;font-weight:500}#birthday-ui #panel .book-today p{font-size:12px;margin:6px 0 10px}
+@media(max-width:620px),(max-height:620px){#birthday-ui.manor-ui #start.island-invitation{padding:20px 24px;max-height:88dvh;overflow:auto}#birthday-ui #start.island-invitation h2{font-size:25px;margin:9px 0}#birthday-ui #start.island-invitation p{font-size:12px;margin:9px 0}#birthday-ui .arrival-seal{width:48px;height:48px}#birthday-ui .arrival-chapters{font-size:10px;gap:7px;padding:10px 0;margin-top:10px}#birthday-ui #today-invitation{bottom:95px;padding:13px 18px}#birthday-ui #today-invitation h2{font-size:20px}#birthday-ui #first-walk-tip{max-width:230px}#birthday-ui #first-walk-tip button{min-height:38px}}
+
+/* A sealed invitation uses linework over the coastline, with no solid panel. */
+#birthday-ui.manor-ui #start.island-invitation.birthday-invitation{width:min(490px,calc(100vw - 56px));padding:10px 12px 14px;background:none;border:0;box-shadow:none}
+#birthday-ui #start.birthday-invitation [hidden]{display:none!important}
+#birthday-ui #start.birthday-invitation .arrival-envelope{position:relative;text-align:center;padding:0 12px 6px;color:#fff4e1}
+#birthday-ui #start.birthday-invitation .invitation-envelope-drawing{display:block;width:100%;max-height:230px;margin:0 auto 8px;stroke:#e4c493;stroke-width:1.1;filter:drop-shadow(0 3px 10px #100e0b80)}
+#birthday-ui #start.birthday-invitation .arrival-envelope>small,#birthday-ui #start.birthday-invitation .arrival-letter>small{font-size:10px;letter-spacing:.22em;color:#e4c493}
+#birthday-ui #start.birthday-invitation .arrival-envelope h2{font:400 34px/1.5 'Songti SC','SimSun',Georgia,serif;letter-spacing:.18em;margin:12px 0 5px;color:#fff4e1}
+#birthday-ui #start.birthday-invitation .arrival-envelope p{font-size:13px;letter-spacing:.16em;color:#e0d4c2;margin:0 0 21px}
+#birthday-ui #start.birthday-invitation #open-invitation{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;min-height:54px;padding:10px 4px;margin:0;background:none;box-shadow:none;border:0;border-top:1px solid #e4c4934d;border-bottom:1px solid #e4c4934d;border-radius:0;color:#fff4e1;font:400 15px/1.7 'Songti SC','SimSun',Georgia,serif;letter-spacing:.12em;cursor:pointer}
+#birthday-ui #start.birthday-invitation #open-invitation span{font:400 25px/1 Georgia,serif;color:#e4c493}
+#birthday-ui #start.birthday-invitation #open-invitation:hover{color:#ffe0a1;border-color:#e9cc8fcc;background:none}
+#birthday-ui #start.birthday-invitation button:focus-visible,#birthday-ui #start.birthday-invitation input:focus-visible,#birthday-ui #start.birthday-invitation a:focus-visible{outline:2px solid #ffe0a1;outline-offset:5px}
+#birthday-ui #start.birthday-invitation #arrival-title:focus{outline:none}
+#birthday-ui #start.birthday-invitation .arrival-letter .arrival-body{white-space:pre-line;line-height:2.1;margin:0 0 8px}
+#birthday-ui #start.birthday-invitation .arrival-letter .arrival-signature{margin:5px 0 22px;text-align:right;font:400 16px/1.8 'Songti SC','SimSun',Georgia,serif;letter-spacing:.13em;color:#e4c493}
+#birthday-ui #start.birthday-invitation.invitation-opened .arrival-letter{animation:invitation-unfold .65s ease-out both}
+@keyframes invitation-unfold{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:620px),(max-height:620px){
+ #birthday-ui.manor-ui #start.island-invitation.birthday-invitation{left:24px;width:min(480px,calc(100vw - 48px));max-height:calc(100dvh - 32px);padding:8px}
+ #birthday-ui #start.birthday-invitation .invitation-envelope-drawing{max-height:130px;margin-bottom:6px}
+ #birthday-ui #start.birthday-invitation .arrival-envelope h2{font-size:26px;margin:7px 0 3px}
+ #birthday-ui #start.birthday-invitation .arrival-envelope p{font-size:12px;margin-bottom:12px}
+ #birthday-ui #start.birthday-invitation .arrival-letter .arrival-signature{font-size:14px;margin:5px 0 12px}
+ #birthday-ui #start.birthday-invitation .arrival-chapters{flex-wrap:wrap;row-gap:7px}
+}
+@media(prefers-reduced-motion:reduce){#birthday-ui #start.birthday-invitation.invitation-opened .arrival-letter{animation:none}}
+
+#birthday-ui .voice-moment{border-top:1px solid #bdab8055;margin-top:18px;padding-top:12px}#birthday-ui .voice-status{font-size:12px;color:#bfa877}#birthday-ui #arrival-voice{max-width:340px;margin-top:14px;text-shadow:0 1px 5px #000}#birthday-ui #arrival-voice .voice-transcript{font-size:13px;line-height:1.7;color:#f4ead7}#birthday-ui #arrival-voice button{font-size:12px;padding:6px 10px}#birthday-ui .voice-transcript{white-space:pre-wrap}

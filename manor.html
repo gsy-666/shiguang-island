@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>拾光岛 · 留给你的生日</title>
+	<link rel="preload" as="image" href="ui/keyart-720.jpg" imagesrcset="ui/keyart-720.jpg 1280w, ui/keyart.jpg 2560w" imagesizes="100vw" />
+	<link rel="stylesheet" href="/src/ui/ui.css" />
+	<style>
+		html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+		#app, #app canvas { display: block; }
+		#fps { position: fixed; top: 10px; left: 12px; z-index: 50; font: 500 12px/1.2 'JetBrains Mono', ui-monospace, monospace;
+			color: #e8f6ff; background: rgba(8, 14, 22, 0.55); padding: 5px 9px; border-radius: 6px; pointer-events: none;
+			backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); letter-spacing: 0.02em; }
+		.loader-title { font-size: min(88px, 14cqi); letter-spacing: 0.18em; }
+		.loader-browser { margin: 0; color: var(--tw-ink-2); font-size: 12px; line-height: 1.55; }
+		.loader-control-touch { display: none; }
+		.filing-note { margin: 18px 0 0; font: 400 11px/1.6 sans-serif; }
+		.filing-note a { color: inherit; opacity: .75; text-underline-offset: 3px; }
+		.filing-note a:hover, .filing-note a:focus-visible { opacity: 1; }
+		#loader .filing-note { position: absolute; bottom: 12px; right: 20px; color: #eee6d7; z-index: 2; }
+		#birthday-ui #start .filing-note, #birthday-ui #paused .filing-note { font-size: 11px; margin: 18px 0 0; }
+		@media (pointer: coarse) {
+			.loader-control-desktop { display: none; }
+			.loader-control-touch { display: inline; }
+		}
+	</style>
+</head>
+<body>
+	<div id="app"></div>
+	<div id="fps" hidden>-- fps</div>
+	<div id="loader" role="region" aria-label="正在准备你的生日小岛">
+		<img class="loader-art" src="ui/keyart-720.jpg" srcset="ui/keyart-720.jpg 1280w, ui/keyart.jpg 2560w" sizes="100vw" alt="" decoding="async" fetchpriority="high" onload="this.classList.add('is-in')" />
+		<div class="loader-scrim"></div>
+		<div class="loader-inner">
+			<div class="loader-brand">
+				<p class="loader-kicker">留给你的生日</p>
+				<h1 class="loader-title">拾光岛</h1>
+				<p class="loader-tagline">听一首歌，许一个愿望，看看海上的烟花。今天，你可以慢慢来。</p>
+			</div>
+			<div class="loader-panel">
+				<div class="loader-row" role="status" aria-live="polite">
+					<span class="loader-status">正在准备小岛…</span>
+					<span class="loader-meta"><span class="loader-pct">准备中</span><span class="loader-time">0:00</span></span>
+				</div>
+				<div class="loader-bar"><div class="loader-fill"></div><div class="loader-glint"></div></div>
+				<div class="loader-note">首次进入需要加载岛屿资源并准备画面，请稍等片刻。</div>
+				<p class="loader-browser">请使用支持 WebGPU 的浏览器，以 HTTPS 或本地服务打开。若无法进入，请更新浏览器并检查硬件加速设置。</p>
+				<div class="loader-tips">
+					<span class="loader-tip-label">提示</span>
+					<div class="loader-tip-list">
+						<p class="loader-tip"><span class="loader-control-desktop"><kbd>WASD</kbd> 行走，按住 <kbd>Shift</kbd> 加速；拖动鼠标转动视角，滚轮调整距离。</span><span class="loader-control-touch">左侧摇杆行走，右侧拖动看四周；轻点“加速”切换快走，靠近物品后轻点“互动”。</span></p>
+						<p class="loader-tip">从花园门廊进入，穿过客厅可以看到泳池与大海。</p>
+						<p class="loader-tip">靠近蛋糕、生日信或八音盒，<span class="loader-control-desktop">按 <kbd>E</kbd></span><span class="loader-control-touch">轻点“互动”</span>，看看留给你的小心意。</p>
+						<p class="loader-tip">生日不需要先完成出海或其他任务，想庆祝时再走近蛋糕。</p>
+						<p class="loader-tip">生日之后可以领取收藏卡。在“珍藏”里回看卡片、留下观星合影，也可以保存图片。</p>
+						<p class="loader-tip">从「出海」或私人接驳点登船，WASD 驾驶；去珊瑚海下潜看鱼群，R 随时返回别墅。</p>
+						<p class="loader-tip">点亮生日夜后，到泳池海景露台看星空；约 43 秒的海上烟火，由你决定何时开始。</p>
+						<p class="loader-tip">轻点“开始散步”开启声音。二楼的八音盒可以换曲、暂停音乐或调整音量。</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script type="module" src="/src/manor-v1/Entry.js"></script>
+</body>
+</html>
+

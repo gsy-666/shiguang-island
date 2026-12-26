@@ -1,0 +1,19 @@
+#birthday-ui #island-cinematic[hidden]{display:none}
+#birthday-ui #island-cinematic{position:fixed;inset:0;width:100%;height:100%;max-width:none;box-sizing:border-box;padding:0;border:0;border-radius:0;transform:none;box-shadow:none;z-index:90;display:flex;align-items:center;justify-content:center;background:#060d18;pointer-events:auto;color:#f7ebd7;overflow:hidden}
+#birthday-ui #island-cinematic video{width:100%;height:100%;object-fit:contain;pointer-events:none}
+#birthday-ui #island-cinematic .cg-top{position:absolute;top:16px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;letter-spacing:.08em}
+#birthday-ui #island-cinematic .cg-top>div{display:flex;gap:10px}
+#birthday-ui #island-cinematic button{min-height:44px;padding:8px 14px;border:1px solid #d2be9370;border-radius:8px;background:#0d1e31df;color:#fff1d6;font-size:13px;cursor:pointer;letter-spacing:0}
+#birthday-ui #island-cinematic button:focus-visible{outline:3px solid #efd19c;outline-offset:3px}
+#birthday-ui #island-cinematic .cg-status{position:absolute;bottom:20%;max-width:calc(100% - 48px);box-sizing:border-box;padding:10px 20px;border:1px solid #d2be9355;background:#08121ed9;border-radius:3px;color:#f7ebd7;font-size:14px;line-height:1.6;text-align:center;text-shadow:0 1px 3px #000}
+#birthday-ui #island-cinematic .cg-status:empty{display:none}
+#birthday-ui #island-cinematic .cg-bottom{position:absolute;bottom:10px;left:24px;right:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;color:#d1c9b6;font-size:12px;letter-spacing:.05em;text-shadow:0 1px 3px #000}
+#birthday-ui #island-cinematic .cg-hint{margin:0}
+#birthday-ui #island-cinematic .cg-credit{flex-shrink:0;color:#c1b79f;text-decoration:none;font-size:10px;padding:7px 0}
+#birthday-ui #island-cinematic .cg-credit:hover{color:#fff1d6;text-decoration:underline;text-underline-offset:4px}
+#birthday-ui #island-cinematic .cg-credit:focus-visible{outline:2px solid #efd19c;outline-offset:4px}
+#birthday-ui.manor-cinematic #journey-invitation{display:none}
+#birthday-ui .cg-choice{display:flex;align-items:center;gap:8px;min-height:44px;margin:10px 0;font-size:13px}#birthday-ui .cg-choice input{width:18px;height:18px;margin:0;accent-color:#a8874b}
+#birthday-ui .cg-replays{margin-top:18px;border-top:1px solid #bda57855;padding-top:10px}#birthday-ui .cg-replays p{font-size:12px}#birthday-ui .cg-replays button{display:block;margin-top:8px}#birthday-ui .cg-replays [hidden]{display:none}
+@media(max-height:540px){#birthday-ui #island-cinematic .cg-top{top:8px;left:12px;right:12px;font-size:11px}#birthday-ui #island-cinematic button{padding:6px 10px}#birthday-ui #island-cinematic .cg-bottom{bottom:4px;left:12px;right:12px;font-size:10px}}
+@media(max-width:680px){#birthday-ui #island-cinematic .cg-bottom{flex-direction:column;gap:2px;text-align:center}#birthday-ui #island-cinematic .cg-credit{font-size:9px;padding:2px}}

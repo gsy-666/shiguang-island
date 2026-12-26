@@ -1,0 +1,37 @@
+{
+  "source": "Existing original birthday-card layered illustration. Reuses birthday-card original title, subtitle, edition, and blessing. Does not include the failed lineart, a GLB, Three, hand models, or fonts.",
+  "loading": "Requested only by BirthdayCard.mount; not preloaded by initial island entry.",
+  "assets": [
+    {
+      "file": "background.webp",
+      "bytes": 281702,
+      "source": "birthday-card/assets/background.png",
+      "sourceSha256": "7543db964d66e780fed6811d5a72a9cf019d9947c434002346cb58ef4cddb309",
+      "sha256": "047ad5736e18aff3f49f76b8c00676487157bf7e4240a7a7982463376cfe9b12",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "encoding": "WebP quality 94, original dimensions and alpha"
+    },
+    {
+      "file": "subject.webp",
+      "bytes": 600918,
+      "source": "birthday-card/assets/subject.png",
+      "sourceSha256": "a5f8c75c83671801fa39e166014ec041ee1e428ee72e74d4c99846f278d18b3d",
+      "sha256": "84cf212d85b41016b97cd97ad28f2c027dac7b092694580724bb7dcb4d29f77d",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "encoding": "WebP quality 94, original dimensions and alpha"
+    },
+    {
+      "file": "text.png",
+      "bytes": 20904,
+      "source": "birthday-card/assets/text.png",
+      "sha256": "2463e7d76d6e3b4db4156b43c9d604c58a24d1f7b6b3cfac944e924acaf83c5b",
+      "encoding": "original PNG, unchanged"
+    }
+  ]
+}

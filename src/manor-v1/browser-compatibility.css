@@ -1,0 +1,67 @@
+.browser-compatibility-blocked #loader .loader-inner,
+.browser-compatibility-blocked #loader > .filing-note { visibility: hidden; }
+.browser-compatibility-blocked #loader .loader-art { animation: none; will-change: auto; }
+#browser-compatibility {
+	position: fixed;
+	inset: 0;
+	z-index: 3000;
+	box-sizing: border-box;
+	overflow: auto;
+	overscroll-behavior: contain;
+	color: #ecedea;
+	background: linear-gradient(110deg, rgba(8, 22, 40, .97), rgba(11, 27, 46, .89) 52%, rgba(10, 25, 43, .78));
+	font: 400 14px/1.8 system-ui, -apple-system, 'Microsoft YaHei', sans-serif;
+	-webkit-font-smoothing: antialiased;
+	text-align: left;
+}
+#browser-compatibility * { box-sizing: border-box; }
+#browser-compatibility [hidden] { display: none; }
+#browser-compatibility .compatibility-shell {
+	width: min(1120px, 100%);
+	min-height: 100%;
+	margin: auto;
+	padding: max(28px, env(safe-area-inset-top)) max(28px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) max(28px, env(safe-area-inset-left));
+	display: flex;
+	flex-direction: column;
+}
+#browser-compatibility .compatibility-brand { margin: 0; color: #f3e8d2; font: 400 22px/1.6 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif; letter-spacing: .18em; }
+#browser-compatibility .compatibility-brand span { display: inline-block; margin-left: 20px; padding-left: 20px; border-left: 1px solid #bfa97655; color: #bdc9d6; font: 400 11px/1.5 system-ui, sans-serif; letter-spacing: .12em; }
+#browser-compatibility .compatibility-card { position: relative; width: min(100%, 590px); margin: auto 0; padding: 64px 0 40px; }
+#browser-compatibility .compatibility-emblem { width: 66px; height: 54px; margin-bottom: 17px; color: #d8c496; }
+#browser-compatibility .compatibility-eyebrow { margin: 0 0 13px; color: #c4b38b; font-size: 11px; letter-spacing: .3em; }
+#browser-compatibility h1 { margin: 0 0 24px; color: #f1e8d5; font: 400 clamp(30px, 5vw, 43px)/1.55 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif; letter-spacing: .08em; }
+#browser-compatibility .compatibility-reason { margin: 0 0 20px; max-width: 34em; color: #c4d0dd; }
+#browser-compatibility .compatibility-direction { margin: 0 0 14px; color: #eee7d9; }
+#browser-compatibility .compatibility-desktop { margin: 0; color: #aabacc; font-size: 12px; line-height: 1.9; }
+#browser-compatibility .compatibility-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 30px; padding-top: 24px; border-top: 1px solid #cbb68740; }
+#browser-compatibility button { min-height: 48px; padding: 10px 20px; border: 1px solid #bdaa7c8c; border-radius: 2px; background: transparent; color: #ead9b5; font: inherit; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+#browser-compatibility .compatibility-copy { display: inline-flex; align-items: center; justify-content: center; gap: 10px; color: #17263a; background: #e4d4ae; border-color: #e4d4ae; }
+#browser-compatibility .compatibility-copy svg { width: 19px; height: 19px; }
+#browser-compatibility .compatibility-retry { padding-inline: 0; border-color: transparent; }
+#browser-compatibility .compatibility-retry span { margin-left: 8px; }
+#browser-compatibility button:hover { filter: brightness(1.08); }
+#browser-compatibility button:active { opacity: .8; }
+#browser-compatibility button:disabled { opacity: .6; cursor: wait; }
+#browser-compatibility button:focus-visible, #browser-compatibility textarea:focus-visible { outline: 2px solid #f3dca9; outline-offset: 4px; }
+#browser-compatibility .compatibility-copy-status { margin: 14px 0 0; color: #d2c29f; font-size: 12px; }
+#browser-compatibility .compatibility-copy-status:empty { display: none; }
+#browser-compatibility .compatibility-link { display: block; margin-top: 14px; color: #bccbdd; font-size: 12px; }
+#browser-compatibility .compatibility-link[hidden] { display: none; }
+#browser-compatibility textarea { display: block; width: 100%; margin-top: 8px; padding: 10px 12px; color: #edf1f5; border: 1px solid #cbb68750; border-radius: 2px; background: #07172899; font: 400 16px/1.6 system-ui, sans-serif; resize: vertical; user-select: text; -webkit-user-select: text; }
+#browser-compatibility .compatibility-footer { margin-top: 20px; color: #8c9bac; }
+#browser-compatibility .filing-note { margin: 0; font: 400 11px/1.6 system-ui, sans-serif; }
+#browser-compatibility .filing-note a { color: inherit; }
+@media (max-width: 480px) {
+	#browser-compatibility .compatibility-card { padding-top: 38px; }
+	#browser-compatibility .compatibility-brand span { margin-left: 13px; padding-left: 13px; }
+	#browser-compatibility .compatibility-actions { gap: 10px 20px; }
+	#browser-compatibility button { padding-inline: 16px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+	#browser-compatibility .compatibility-shell { padding: 20px 32px; }
+	#browser-compatibility .compatibility-card { width: 100%; padding-top: 22px; }
+	#browser-compatibility .compatibility-emblem { position: absolute; right: 12px; top: 18px; width: 60px; }
+	#browser-compatibility h1 { font-size: 28px; margin-bottom: 16px; }
+	#browser-compatibility h1 br { display: none; }
+	#browser-compatibility .compatibility-actions { margin-top: 20px; padding-top: 16px; }
+}

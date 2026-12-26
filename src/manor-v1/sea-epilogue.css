@@ -1,0 +1,40 @@
+#birthday-ui #sea-menu:before{content:'';display:block;width:25px;height:25px;margin:0 auto 7px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='white' stroke-width='1.5'%3E%3Cpath d='M3 17h26l-4 9H8Zm13-14v14M17 4l8 9h-8M3 29c3-2 5 2 8 0s5 2 8 0 5 2 10 0'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+/* The sea stays visible through the HUD; only line icons and short labels remain. */
+#birthday-ui.manor-ui #sea-trip{position:fixed;left:28px;bottom:48px;z-index:22;max-width:360px;padding:0;color:#fff4df;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;pointer-events:none;text-shadow:0 1px 3px #071920,0 0 8px #071920}
+#birthday-ui.manor-ui #sea-location{font-size:11px;letter-spacing:.04em;line-height:1.6;margin:0 0 14px 4px;color:#f3ead8;font-variant-numeric:tabular-nums}
+#birthday-ui.manor-ui .sea-actions{display:flex;align-items:flex-start;gap:16px;margin:0;pointer-events:none}
+#birthday-ui.manor-ui #sea-trip button{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;min-width:52px;min-height:65px;padding:4px 2px;margin:0;border:0;border-radius:0;background:none;box-shadow:none;color:#f6ebd5;font-size:11px;font-weight:400;line-height:1.4;letter-spacing:.06em;text-shadow:0 1px 3px #071920,0 0 8px #071920;pointer-events:auto;cursor:pointer;transition:color .16s,transform .16s}
+#birthday-ui.manor-ui #sea-trip .sea-action-icon{position:relative;display:block;width:32px;height:32px;filter:drop-shadow(0 1px 2px #071920) drop-shadow(0 0 5px #071920b0)}
+#birthday-ui.manor-ui #sea-trip svg{display:block;width:32px;height:32px}
+#birthday-ui.manor-ui #sea-trip kbd{position:absolute;right:-11px;top:-3px;font-family:inherit;font-size:10px;line-height:14px;min-width:14px;text-align:center;border:1px solid #ecdfbd99;border-radius:3px;background:none;color:inherit}
+#birthday-ui.manor-ui #sea-trip button:after{content:'';position:absolute;bottom:0;left:calc(50% - 8px);width:16px;height:1px;background:currentColor;opacity:0;transition:opacity .16s}
+#birthday-ui.manor-ui #sea-trip button:hover,#birthday-ui.manor-ui #sea-trip button[aria-pressed=true],#birthday-ui.manor-ui #sea-trip button[aria-expanded=true]{color:#ffe0a5;background:none;box-shadow:none}
+#birthday-ui.manor-ui #sea-trip button:hover:after,#birthday-ui.manor-ui #sea-trip button[aria-pressed=true]:after,#birthday-ui.manor-ui #sea-trip button[aria-expanded=true]:after{opacity:1}
+#birthday-ui.manor-ui #sea-trip button:active{transform:translateY(1px)}
+#birthday-ui.manor-ui #sea-trip button:focus-visible{outline:1px solid #ffe1ae;outline-offset:4px;border-radius:3px}
+#birthday-ui.manor-ui #sea-trip .sea-light-rays{opacity:.2}
+#birthday-ui.manor-ui #sea-trip [aria-pressed=true] .sea-light-rays{opacity:1;stroke-width:2}
+#birthday-ui.manor-ui #sea-help{position:absolute;left:0;bottom:100%;width:min(330px,calc(100vw - 56px));box-sizing:border-box;padding:12px 8px 20px 4px;pointer-events:none}
+#birthday-ui.manor-ui #sea-help:before{content:'';position:absolute;inset:-20px -30px;z-index:-1;background:radial-gradient(ellipse,#081925b8,transparent 72%);pointer-events:none}
+#birthday-ui.manor-ui #sea-help h2{font-size:16px;font-weight:400;margin:0 0 8px;color:#ffe4b3;letter-spacing:.06em}
+#birthday-ui.manor-ui #sea-help p{font-size:12px;line-height:1.9;margin:0;color:#f7efdf}
+@media(prefers-reduced-motion:reduce){#birthday-ui.manor-ui #sea-trip button,#birthday-ui.manor-ui #sea-trip button:after{transition:none}}
+#birthday-ui .sea-destinations{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:24px 0}#birthday-ui.manor-ui .sea-destinations button{text-align:left;padding:16px 6px;background:none;box-shadow:none;border:0;border-bottom:1px solid #d8c49b66;border-radius:0}#birthday-ui .sea-destinations svg{display:block;width:38px;height:38px;margin-bottom:18px;color:#e6c891}#birthday-ui .sea-destinations strong{display:block;font-size:20px;font-weight:500;margin-bottom:12px}#birthday-ui .sea-destinations small{display:block;line-height:1.7}#birthday-ui.manor-ui #sea-encounter{font-size:14px;line-height:1.8;letter-spacing:.04em;margin:0 0 12px 4px;color:#ffe4b3;max-width:320px}#birthday-ui #sea-encounter[hidden]{display:none!important}#birthday-ui #sea-load-status:empty{display:none}
+#birthday-ui #private-transfer{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;background:#132030;color:#f5ead6;text-align:center;pointer-events:none}#birthday-ui #private-transfer p{font-size:22px;letter-spacing:.12em}#birthday-ui #private-transfer small{color:#d0c6b6}
+#birthday-ui.manor-ui:has(#panel.birthday-epilogue:not([hidden]))::before{background:radial-gradient(ellipse at center,#111f2aeb 0%,#152029de 42%,#182127b8 75%,#18212788 100%)}
+#birthday-ui.manor-ui #panel.birthday-epilogue:not(.island-walkbook-panel){box-sizing:border-box;left:50%;right:auto;top:50%;bottom:auto;transform:translate(-50%,-50%);width:min(760px,calc(100vw - 48px));max-width:760px;padding:30px 45px;text-align:center;background:none;border:0;box-shadow:none;color:#fff4e1}
+#birthday-ui.manor-ui #panel.birthday-epilogue h2{font-size:32px;letter-spacing:.1em;margin:18px 0 28px}.epilogue-stars{color:#e4c493;font-size:28px;letter-spacing:16px}.epilogue-stars span{font-size:16px}
+#birthday-ui.manor-ui #panel.birthday-epilogue .epilogue-letter{white-space:pre-wrap;font-size:18px;line-height:2.25;min-height:120px;color:#f4e9d8}.epilogue-marks{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;font-size:12px;color:#decbaa;margin:20px 0}.birthday-epilogue .manor-actions{justify-content:center}.epilogue-footnote{display:block;margin-top:24px;color:#d9c9ad;font-size:11px;letter-spacing:.06em}
+@media(max-width:760px){#birthday-ui.manor-ui #sea-trip{left:18px;bottom:145px;max-width:280px;padding:0}#birthday-ui.manor-ui .sea-actions{gap:10px}#birthday-ui.manor-ui #sea-trip button{min-width:48px}#birthday-ui .sea-destinations{grid-template-columns:1fr;gap:10px}#birthday-ui #panel.birthday-epilogue{padding:25px}.birthday-epilogue h2{font-size:24px!important}.epilogue-letter{font-size:16px;min-height:75px}}
+
+#birthday-ui #private-transfer[hidden],#birthday-ui #sea-trip[hidden],#birthday-ui #sea-trip button[hidden],#birthday-ui #sea-help[hidden]{display:none!important}
+
+/* Earned keepsakes float on the scene, like fine illustrations in a letter. */
+#birthday-ui .epilogue-echoes{display:flex;justify-content:center;flex-wrap:wrap;gap:24px;margin:8px 0 26px;color:#d9bb83}
+#birthday-ui .epilogue-echoes:empty{display:none}
+#birthday-ui .epilogue-echoes figure{display:flex;align-items:center;gap:12px;margin:0;text-align:left;max-width:300px}
+#birthday-ui .epilogue-echoes svg{width:82px;height:82px;flex:0 0 82px;filter:drop-shadow(0 0 8px #d5ab6422)}
+#birthday-ui .epilogue-echoes strong{display:block;font-size:14px;line-height:1.6;font-weight:400;letter-spacing:.04em;color:#f4e9d8}
+#birthday-ui .epilogue-echoes figcaption span{display:block;font-size:11px;line-height:1.8;margin-top:4px;color:#d5c7af}
+#birthday-ui #panel.birthday-epilogue:has(.epilogue-echoes figure) .epilogue-letter{min-height:0;margin-bottom:14px}
+@media(max-width:760px){#birthday-ui .epilogue-echoes{gap:12px;margin-bottom:18px}#birthday-ui .epilogue-echoes figure{max-width:260px}#birthday-ui .epilogue-echoes svg{width:66px;height:66px;flex-basis:66px}}

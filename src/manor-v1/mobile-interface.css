@@ -1,0 +1,234 @@
+/* Loaded after the desktop themes. Every rule is gated by actual touch input. */
+#birthday-ui.manor-ui.manor-mobile {
+ --mobile-top: env(safe-area-inset-top, 0px);
+ --mobile-right: env(safe-area-inset-right, 0px);
+ --mobile-bottom: env(safe-area-inset-bottom, 0px);
+ --mobile-left: env(safe-area-inset-left, 0px);
+ --mobile-ivory: #fff1d6;
+ --mobile-gold: #e8c88d;
+ --mobile-rule: #e8c88d70;
+ font-size: 14px;
+}
+#birthday-ui.manor-ui.manor-mobile > header {
+ top: 0; left: 0; right: 0;
+ box-sizing: border-box; min-height: 60px; padding: calc(5px + var(--mobile-top)) calc(14px + var(--mobile-right)) 4px calc(14px + var(--mobile-left));
+ align-items: flex-start; gap: 12px;
+}
+#birthday-ui.manor-ui.manor-mobile > header > div:first-child { max-width: calc(100% - 126px); padding-top: 4px; }
+#birthday-ui.manor-ui.manor-mobile > header small { display: none; }
+#birthday-ui.manor-ui.manor-mobile > header h1 { font-size: 16px; line-height: 1.5; margin: 4px 0; }
+#birthday-ui.manor-ui.manor-mobile .header-actions { position: relative; gap: 8px; flex: 0 0 auto; }
+#birthday-ui.manor-ui.manor-mobile .header-actions > button {
+ display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1px;
+ box-sizing: border-box; width: 48px; min-width: 48px; height: 52px; min-height: 52px; padding: 3px 0;
+ border: 0; border-radius: 4px; background: #101c2733; box-shadow: none;
+ color: var(--mobile-ivory); font-size: 14px; line-height: 20px; letter-spacing: 0; touch-action: manipulation;
+}
+#birthday-ui.manor-ui.manor-mobile .header-actions > button::before { width: 23px; height: 23px; margin: 0; }
+#birthday-ui.manor-ui.manor-mobile #mobile-menu-toggle::before,
+#birthday-ui.manor-ui.manor-mobile #mobile-menu-toggle::after { display: none; }
+#birthday-ui.manor-ui.manor-mobile #mobile-menu-toggle svg { display: block; width: 25px; height: 25px; }
+#birthday-ui.manor-ui.manor-mobile #mobile-menu-toggle[aria-expanded=true] { color: #fff7e8; background: #26313bd9; box-shadow: inset 0 -1px var(--mobile-gold); }
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu {
+ position: absolute; top: calc(100% + 7px); right: 0; z-index: 80; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px 8px;
+ box-sizing: border-box; width: min(316px,calc(100vw - 28px - var(--mobile-left) - var(--mobile-right)));
+ max-height: calc(100dvh - 88px - var(--mobile-top) - var(--mobile-bottom)); overflow-y: auto; overscroll-behavior: contain;
+ padding: 10px; border: 1px solid var(--mobile-rule); border-radius: 5px;
+ background: linear-gradient(145deg,#172330f5,#17212ded); box-shadow: 0 10px 30px #030b1466; color: var(--mobile-ivory);
+ pointer-events: auto; scrollbar-width: thin; scrollbar-color: #e8c88d70 transparent;
+}
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu[hidden] { display: none; }
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu button {
+ display: flex; flex-direction: row; justify-content: flex-start; align-items: center; gap: 9px;
+ box-sizing: border-box; min-width: 0; min-height: 48px; width: 100%; padding: 8px 5px; margin: 0;
+ border: 0; border-bottom: 1px solid #e8c88d2e; border-radius: 0; background: none; box-shadow: none;
+ color: var(--mobile-ivory); font-size: 14px; line-height: 1.4; letter-spacing: 0; white-space: normal; text-align: left;
+ touch-action: manipulation;
+}
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu button::before { flex: 0 0 25px; width: 25px; height: 25px; margin: 0; }
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu button::after { display: none; }
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu button:disabled { opacity: .4; }
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu button:active:not(:disabled) { background: #e8c88d10; color: #ffdf9d; }
+#birthday-ui.manor-ui.manor-mobile #mobile-action-menu button[aria-pressed=true] { color: #ffdf9d; border-bottom-color: #e8c88d99; }
+#birthday-ui.manor-ui.manor-mobile :is(#mobile-menu-toggle,#mobile-action-menu button,#touch-controls button):focus-visible { outline: 2px solid var(--mobile-gold); outline-offset: 2px; }
+
+/* A clear central corridor separates the walking and looking thumbs. */
+#birthday-ui.manor-ui.manor-mobile #touch-controls { display: block; }
+#birthday-ui.manor-ui.manor-mobile #stick,
+#birthday-ui.manor-ui.manor-mobile #touch-look {
+ position: absolute; display: grid; place-items: center; box-sizing: border-box;
+ bottom: calc(18px + var(--mobile-bottom)); border: 1px solid #ecd3a475; border-radius: 50%;
+ color: var(--mobile-ivory); background: radial-gradient(circle,#17222e4d,#17222e1f 65%,#e8c88d0a);
+ box-shadow: inset 0 0 0 5px #fff1d605,0 2px 12px #0a14231f; text-shadow: 0 1px 4px #05121d;
+ pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+}
+#birthday-ui.manor-ui.manor-mobile #stick { left: calc(14px + var(--mobile-left)); width: 96px; height: 96px; }
+#birthday-ui.manor-ui.manor-mobile #stick i { width: 34px; height: 34px; margin: 0; position: relative; top: auto; left: auto; border: 1px solid #fff2dba3; border-radius: 50%; background: #f1dbb45e; box-shadow: 0 2px 9px #0a142333; }
+#birthday-ui.manor-ui.manor-mobile #touch-look { right: calc(106px + var(--mobile-right)); width: 104px; height: 104px; font-size: 14px; line-height: 1.5; text-align: center; white-space: pre-line; padding: 12px; }
+#birthday-ui.manor-ui.manor-mobile #touch-controls button {
+ position: absolute; box-sizing: border-box; min-height: 48px; min-width: 72px; margin: 0; padding: 9px 8px;
+ border: 1px solid var(--mobile-rule); border-radius: 4px; background: linear-gradient(145deg,#17222ecc,#17222e8c);
+ color: var(--mobile-ivory); box-shadow: 0 2px 9px #0a14232a; font-size: 14px; line-height: 1.4;
+ text-shadow: 0 1px 3px #05121d; pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+#birthday-ui.manor-ui.manor-mobile #fast { right: calc(14px + var(--mobile-right)); bottom: calc(74px + var(--mobile-bottom)); }
+#birthday-ui.manor-ui.manor-mobile #interact { right: calc(14px + var(--mobile-right)); bottom: calc(18px + var(--mobile-bottom)); width: 72px; }
+#birthday-ui.manor-ui.manor-mobile #fast[aria-pressed=true],
+#birthday-ui.manor-ui.manor-mobile #touch-controls button[aria-pressed=true] { color: #ffe0a5; border-color: #ffdc98; background: #4b4335bd; }
+#birthday-ui.manor-ui.manor-mobile #stop-fireworks { right: calc(14px + var(--mobile-right)); bottom: calc(134px + var(--mobile-bottom)); max-width: 86px; }
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-rise,
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-dive {
+ bottom: calc(126px + var(--mobile-bottom)); width: 48px; min-width: 48px; max-width: 48px; height: 44px; min-height: 44px; max-height: 44px;
+ display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 2px; font-size: 14px; line-height: 18px;
+}
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-rise { right: calc(102px + var(--mobile-right)); }
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-dive { right: calc(156px + var(--mobile-right)); }
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-rise svg,
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-dive svg { display: block; flex: 0 0 18px; width: 18px; height: 18px; }
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-rise span,
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-dive span { display: block; font-size: 14px; line-height: 18px; white-space: nowrap; }
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-rise[hidden],
+#birthday-ui.manor-ui.manor-mobile #touch-controls #touch-dive[hidden] { display: none; }
+#birthday-ui.manor-ui.manor-mobile.manor-mobile-menu-open #touch-controls,
+#birthday-ui.manor-ui.manor-mobile.manor-mobile-menu-open #interaction-prompt,
+#birthday-ui.manor-ui.manor-mobile.manor-mobile-menu-open #sea-trip,
+#birthday-ui.manor-ui.manor-mobile.manor-mobile-menu-open #route { visibility: hidden; }
+#birthday-ui.manor-ui.manor-mobile.manor-mobile-menu-open #sea-trip,
+#birthday-ui.manor-ui.manor-mobile.manor-mobile-menu-open #sea-trip * { pointer-events: none; }
+#birthday-ui.manor-ui.manor-mobile > footer { display: none; }
+#birthday-ui.manor-ui.manor-mobile .start-desktop { display: none; }
+#birthday-ui.manor-ui.manor-mobile .start-touch { display: block; }
+
+#birthday-ui.manor-ui.manor-mobile #interaction-prompt {
+ top: auto; right: calc(212px + var(--mobile-right)); bottom: calc(18px + var(--mobile-bottom));
+ width: min(280px,calc(100vw - 338px - var(--mobile-left) - var(--mobile-right))); max-width: none;
+}
+#birthday-ui.manor-ui.manor-mobile #interaction-prompt .interaction-heading { padding: 0 5px 4px; font-size: 14px; line-height: 1.4; gap: 6px; }
+#birthday-ui.manor-ui.manor-mobile #interaction-prompt .interaction-ready { display: none; }
+#birthday-ui.manor-ui.manor-mobile #interaction-prompt button { min-height: 48px; font-size: 14px; padding: 7px 9px; gap: 8px; }
+#birthday-ui.manor-ui.manor-mobile #interaction-prompt kbd { display: none; }
+#birthday-ui.manor-ui.manor-mobile #interaction-prompt .interaction-secondary { min-height: 44px; font-size: 14px; margin-top: 4px; }
+#birthday-ui.manor-ui.manor-mobile #hint { bottom: calc(135px + var(--mobile-bottom)); width: min(340px,calc(100vw - 250px)); font-size: 14px; line-height: 1.6; }
+#birthday-ui.manor-ui.manor-mobile #route {
+ top: calc(64px + var(--mobile-top)); left: calc(14px + var(--mobile-left));
+ width: min(260px,calc(100vw - 300px - var(--mobile-left) - var(--mobile-right))); max-height: calc(100dvh - 206px - var(--mobile-top) - var(--mobile-bottom));
+ max-width: calc(100vw - 28px - var(--mobile-left) - var(--mobile-right));
+ display: flex; flex-direction: column; align-items: stretch; gap: 4px; min-height: 0;
+ box-sizing: border-box; padding: 0 4px 0 12px; overflow: hidden; pointer-events: auto;
+ scrollbar-width: thin; scrollbar-color: #e8c88d66 transparent;
+}
+#birthday-ui.manor-ui.manor-mobile #route #journey-detail {
+ flex: 1 1 auto; min-height: 0; min-width: 0; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y;
+ scroll-padding: 4px; scrollbar-width: thin; scrollbar-color: #e8c88d66 transparent;
+}
+#birthday-ui.manor-ui.manor-mobile #route :is(small,p,button,#direction,#floor,#quest-chapter),
+#birthday-ui.manor-ui.manor-mobile #route #stage { font-size: 14px; line-height: 1.5; }
+#birthday-ui.manor-ui.manor-mobile #route button { min-height: 44px; }
+#birthday-ui.manor-ui.manor-mobile #route .quest-route-actions {
+ flex: 0 0 auto; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; gap: 8px;
+ box-sizing: border-box; width: 100%; margin: 0; padding-top: 4px;
+}
+#birthday-ui.manor-ui.manor-mobile #route :is(#quest-help,#journey-toggle) {
+ box-sizing: border-box; position: static; min-width: 100px; width: 100%; margin: 0; padding: 4px 0; white-space: nowrap;
+}
+#birthday-ui.manor-ui.manor-mobile #route.journey-folded { width: max-content; }
+#birthday-ui.manor-ui.manor-mobile #route.journey-folded .quest-route-actions { grid-template-columns: 1fr; }
+#birthday-ui.manor-ui.manor-mobile #first-walk-tip { box-sizing: border-box; max-width: none; padding: 6px 0 0; }
+#birthday-ui.manor-ui.manor-mobile #first-walk-tip button {
+ display: block; position: static; box-sizing: border-box; width: 100%; min-width: 140px; min-height: 44px; margin: 4px 0 0;
+ padding: 6px 0; text-align: left; white-space: normal; border-bottom: 1px solid #e8c88d40;
+}
+#birthday-ui.manor-ui.manor-mobile #first-walk-tip button::before { display: none; }
+#birthday-ui.manor-ui.manor-mobile #quest-notice { top: calc(64px + var(--mobile-top)); max-width: calc(100vw - 320px); }
+#birthday-ui.manor-ui.manor-mobile #quest-notice :is(small,strong) { font-size: 14px; }
+
+/* Sailing actions stay above the left thumb, never under the diving controls. */
+#birthday-ui.manor-ui.manor-mobile.manor-mobile-at-sea #route { display: none; }
+#birthday-ui.manor-ui.manor-mobile #sea-trip {
+ top: calc(64px + var(--mobile-top)); bottom: auto; left: calc(14px + var(--mobile-left));
+ width: min(390px,calc(100vw - 280px - var(--mobile-left) - var(--mobile-right))); max-width: none;
+ display: flex; flex-direction: column; max-height: calc(100dvh - 194px - var(--mobile-top) - var(--mobile-bottom));
+}
+#birthday-ui.manor-ui.manor-mobile #sea-trip[hidden] { display: none; }
+#birthday-ui.manor-ui.manor-mobile #sea-location { order: 0; flex: 0 0 auto; margin: 0 0 7px; font-size: 14px; line-height: 1.5; }
+#birthday-ui.manor-ui.manor-mobile .sea-actions { order: 1; flex: 0 0 auto; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 10px; }
+#birthday-ui.manor-ui.manor-mobile .sea-actions button { min-width: 48px; min-height: 54px; padding: 3px 2px; gap: 3px; font-size: 14px; line-height: 1.4; }
+#birthday-ui.manor-ui.manor-mobile .sea-action-icon,
+#birthday-ui.manor-ui.manor-mobile .sea-action-icon svg { width: 26px; height: 26px; }
+#birthday-ui.manor-ui.manor-mobile .sea-action-icon kbd { display: none; }
+#birthday-ui.manor-ui.manor-mobile #sea-help {
+ position: relative; top: auto; bottom: auto; left: 0; box-sizing: border-box; width: 100%; order: 3; flex: 1 1 auto;
+ min-height: 0; max-height: none; margin-top: 8px; overflow-y: auto; overscroll-behavior: contain;
+ padding: 10px 12px; border: 1px solid #e8c88d40; border-radius: 4px; background: #17222eeb; pointer-events: auto;
+}
+#birthday-ui.manor-ui.manor-mobile #sea-help h2 { margin: 0 0 5px; font-size: 16px; }
+#birthday-ui.manor-ui.manor-mobile #sea-help p { margin: 0; font-size: 14px; line-height: 1.6; }
+#birthday-ui.manor-ui.manor-mobile #sea-help::before { display: none; }
+#birthday-ui.manor-ui.manor-mobile #sea-encounter { order: 2; flex: 0 1 auto; min-height: 0; max-height: 3em; margin: 6px 0 0; max-width: none; overflow-y: auto; pointer-events: auto; font-size: 14px; line-height: 1.5; }
+
+/* The viewport can be only 375px tall. Dialogs scroll inside the safe area. */
+#birthday-ui.manor-ui.manor-mobile #panel,
+#birthday-ui.manor-ui.manor-mobile #panel:not(.island-walkbook-panel),
+#birthday-ui.manor-ui.manor-mobile #start.island-invitation,
+#birthday-ui.manor-ui.manor-mobile #paused {
+ box-sizing: border-box; top: calc(12px + var(--mobile-top)); bottom: auto; left: auto; right: calc(14px + var(--mobile-right)); transform: none;
+ width: min(560px,calc(100vw - 28px - var(--mobile-left) - var(--mobile-right))); max-width: none;
+ max-height: calc(100dvh - 24px - var(--mobile-top) - var(--mobile-bottom)); overflow-y: auto; overscroll-behavior: contain;
+ padding: 12px 18px; scroll-padding: 12px; -webkit-overflow-scrolling: touch;
+}
+#birthday-ui.manor-ui.manor-mobile #panel:not(.letter-stationery-panel) :is(p,small,label,li,button),
+#birthday-ui.manor-ui.manor-mobile #start :is(p,small,label,button),
+#birthday-ui.manor-ui.manor-mobile #paused :is(p,small,button) { font-size: max(14px,1em); }
+#birthday-ui.manor-ui.manor-mobile #panel button,
+#birthday-ui.manor-ui.manor-mobile #start button,
+#birthday-ui.manor-ui.manor-mobile #paused button { min-height: 44px; touch-action: manipulation; }
+#birthday-ui.manor-ui.manor-mobile #panel :is(input:not([type=checkbox]):not([type=range]),textarea) { font-size: 16px; }
+#birthday-ui.manor-ui.manor-mobile #start.island-invitation h2,
+#birthday-ui.manor-ui.manor-mobile #paused h2 { font-size: 27px; margin-top: 8px; }
+#birthday-ui.manor-ui.manor-mobile #start .cg-choice { display: flex; align-items: center; min-height: 44px; gap: 8px; }
+#birthday-ui.manor-ui.manor-mobile #start .cg-choice input { width: 20px; height: 20px; flex: 0 0 20px; }
+#birthday-ui.manor-ui.manor-mobile #panel .sea-destinations { grid-template-columns: repeat(2,minmax(0,1fr)); }
+
+/* Keep the wax seal, skip action and close button reachable in short landscape. */
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel:not(.island-walkbook-panel) {
+ left: calc(14px + var(--mobile-left)); right: calc(14px + var(--mobile-right)); margin: 0 auto;
+ width: min(700px,calc(100vw - 28px - var(--mobile-left) - var(--mobile-right))); padding: 0 4px 4px;
+ overflow: hidden; animation: none;
+}
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel .letter-toolbar {
+ min-height: 48px; padding: 0 0 4px; gap: 8px; font-size: 14px; letter-spacing: .04em;
+}
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel button.letter-dismiss { flex: 0 0 44px; width: 44px; height: 44px; min-height: 44px; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel button.letter-ritual-replay { min-height: 44px; font-size: 14px; margin-right: 2px; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel .letter-scroll { flex: 1 1 auto; min-height: 0; box-shadow: 0 8px 24px #050b1355; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel .letter-actions { padding: 4px 2px 0; gap: 4px 16px; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel .letter-actions button { font-size: 14px; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel :is(.letter-heading small,.letter-footnote,.letter-coupon p:last-child) { font-size: 14px; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-ritual-panel:not(.island-walkbook-panel) { overflow-y: auto; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-ritual-panel .letter-toolbar { position: sticky; top: 0; z-index: 8; flex-shrink: 0; background: linear-gradient(#14202bf2,#14202be6); }
+#birthday-ui.manor-ui.manor-mobile .letter-ritual-scene { flex: 0 0 auto; padding: 0 12px 4px; }
+#birthday-ui.manor-ui.manor-mobile #panel .letter-ritual-overline { margin: 0 0 32px; font-size: 14px; line-height: 1.5; letter-spacing: .12em; }
+#birthday-ui.manor-ui.manor-mobile .letter-envelope { width: min(480px,100%); height: clamp(148px,43dvh,210px); flex: 0 0 auto; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-ritual-panel .letter-envelope h2 { top: 65%; left: 36px; font-size: 26px; }
+#birthday-ui.manor-ui.manor-mobile .letter-envelope-rule { left: 22px; bottom: 12px; }
+#birthday-ui.manor-ui.manor-mobile #panel .letter-envelope-front p { right: 24px; bottom: 10px; font-size: 20px; }
+#birthday-ui.manor-ui.manor-mobile #panel .letter-envelope-front p span { font-size: 14px; }
+#birthday-ui.manor-ui.manor-mobile .letter-envelope-paper { padding: 15px 24px; }
+#birthday-ui.manor-ui.manor-mobile .letter-envelope-paper i { margin: 9px auto; }
+#birthday-ui.manor-ui.manor-mobile #panel.letter-ritual-panel button.letter-wax-seal { width: 60px; height: 60px; min-height: 60px; }
+#birthday-ui.manor-ui.manor-mobile #panel .letter-wax-seal svg { width: 49px; height: 49px; }
+#birthday-ui.manor-ui.manor-mobile #panel .letter-wax-seal span { top: calc(100% + 6px); font-size: 14px; }
+#birthday-ui.manor-ui.manor-mobile #panel .letter-ritual-hint { margin: 12px 0 4px; font-size: 14px; line-height: 1.6; }
+#birthday-ui.manor-ui.manor-mobile #panel button.letter-ritual-skip { min-height: 44px; font-size: 14px; }
+@media (max-height: 440px) {
+ #birthday-ui.manor-ui.manor-mobile #panel.letter-ritual-panel .letter-toolbar { min-height: 44px; }
+ #birthday-ui.manor-ui.manor-mobile #panel .letter-ritual-overline { margin-bottom: 29px; }
+ #birthday-ui.manor-ui.manor-mobile #panel .letter-ritual-hint { margin-top: 8px; }
+ #birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel .letter-sheet { padding: 22px 38px; }
+ #birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel .letter-heading { padding-bottom: 12px; }
+ #birthday-ui.manor-ui.manor-mobile #panel.letter-stationery-panel .letter-heading h2 { font-size: 29px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ #birthday-ui.manor-ui.manor-mobile #mobile-action-menu,
+ #birthday-ui.manor-ui.manor-mobile #touch-controls button { animation: none; transition: none; }
+}

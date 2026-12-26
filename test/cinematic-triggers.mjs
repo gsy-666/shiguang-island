@@ -1,0 +1,19 @@
+import assert from 'node:assert/strict';
+import {CinematicTriggers,cinematicProgress,automaticChapter} from '../src/manor-v1/CinematicTriggers.js';
+const checks=[];function check(name,fn){fn();checks.push(name)}
+const state=(extra={})=>({ready:true,position:{x:25,y:3.04,z:-104},local:{x:0,y:.14,z:-16.5},night:false,birthdayCompleted:false,aboard:false,docked:true,returned:false,seen:new Set(),...extra});
+const tick=(trigger,s,n=60)=>{const result=[];for(let i=0;i<n;i++){const key=trigger.update(1/60,s);if(key){result.push(key);s.seen.add(key)}}return result};
+check('first chapters stay on with either motion preference and legacy opt-outs',()=>{assert.deepEqual(cinematicProgress(null),{auto:true,seen:[]});assert(cinematicProgress(null,true).auto);assert(cinematicProgress({auto:true},true).auto);assert(cinematicProgress({auto:false},true).auto);assert(cinematicProgress({auto:false},false).auto)});
+check('only known chapter keys and a boolean preference enter the save',()=>assert.deepEqual(cinematicProgress({seen:['arrival','arrival','secret',null,'night'],auto:'false'}),{auto:true,seen:['arrival','night']}));
+check('legacy completed journey does not reintroduce the arrival chapter',()=>assert.deepEqual(cinematicProgress(undefined,false,true).seen,['arrival']));
+check('standing still on a restored trigger point never auto-plays',()=>{const t=new CinematicTriggers(),s=state();assert.deepEqual(tick(t,s,900),[])});
+check('walk into the gate, dwell, consume once, cross back: exactly one arrival',()=>{const t=new CinematicTriggers(),s=state();t.update(.016,s);s.position.x+=.5;assert.deepEqual(tick(t,s),['arrival']);s.local.z=-25;tick(t,s);s.local.z=-16;assert.deepEqual(tick(t,s,180),[])});
+check('brushing a zone or switching chapters restarts the dwell',()=>{const t=new CinematicTriggers(),s=state();t.moved=true;assert.deepEqual(tick(t,s,20),[]);s.local.z=-25;tick(t,s);s.local.z=-16;assert.deepEqual(tick(t,s,20),[]);assert.deepEqual(tick(t,s,50),['arrival'])});
+check('pause, panels, background or special scenes reset dwell rather than counting wall time',()=>{const t=new CinematicTriggers(),s=state();t.moved=true;tick(t,s,30);s.ready=false;tick(t,s,600);s.ready=true;assert.deepEqual(tick(t,s,30),[]);assert.deepEqual(tick(t,s,30),['arrival'])});
+check('a delayed frame cannot instantly trigger a chapter',()=>{const t=new CinematicTriggers(),s=state();t.moved=true;t.update(1/60,s);assert.equal(t.update(30,s),null);assert(t.elapsed<=.1)});
+const pool=state({local:{x:2.5,y:.5,z:2},birthdayCompleted:true,night:true});
+check('night requires actual night, birthday completion and a supported terrace height',()=>{assert.equal(automaticChapter(pool),'night');for(const patch of[{night:false},{birthdayCompleted:false},{local:{x:2.5,y:3.7,z:2}},{local:{x:2.5,y:-.05,z:2}},{local:{x:2.5,y:.5,z:8}}])assert.equal(automaticChapter({...pool,...patch}),null)});
+check('night arrival waits through a busy interaction and then plays once',()=>{const t=new CinematicTriggers(),s={...pool,seen:new Set(),ready:false};t.moved=true;assert.deepEqual(tick(t,s,180),[]);s.ready=true;assert.deepEqual(tick(t,s),['night']);assert.deepEqual(tick(t,s,180),[])});
+check('ship CG only starts at night after boarding finishes, before departure',()=>{const s=state({aboard:true,night:true});assert.equal(automaticChapter(s),'voyage');for(const patch of[{night:false},{docked:false},{returned:true}])assert.equal(automaticChapter({...s,...patch}),null);const t=new CinematicTriggers();assert.deepEqual(tick(t,s),['voyage'])});
+check('an old birthday-night milestone cannot play the night-sea film in daylight',()=>assert.equal(automaticChapter(state({aboard:true,night:false,birthdayCompleted:true,birthdayNight:true})),null));
+console.log(JSON.stringify({status:'pass',checks,method:'Pure trigger state machine: position gates, active-play dwell, chapter eligibility and persisted progress filtering'},null,2));

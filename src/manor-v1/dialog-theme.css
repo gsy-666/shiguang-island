@@ -1,0 +1,181 @@
+/* Floating menus: the landscape stays visible behind warm ink and fine rules. */
+#birthday-ui.manor-ui {
+  --dialog-ivory: #fff4e1;
+  --dialog-muted: #e0d4c2;
+  --dialog-gold: #e4c493;
+  --dialog-rule: #e4c4934d;
+  --dialog-play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.3' stroke-linejoin='round'%3E%3Ccircle cx='16' cy='16' r='13'/%3E%3Cpath d='m13 10 9 6-9 6Z'/%3E%3C/svg%3E");
+  --dialog-compass: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.3' stroke-linejoin='round'%3E%3Ccircle cx='16' cy='16' r='12'/%3E%3Cpath d='m21 10-3 9-8 3 3-9Z M16 1v5m0 20v5M1 16h5m20 0h5'/%3E%3C/svg%3E");
+  --dialog-book: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.3' stroke-linejoin='round'%3E%3Cpath d='M16 8C12 5 7 4 3 5v21c4-1 9 0 13 3 4-3 9-4 13-3V5c-4-1-9 0-13 3v21M7 10l5 2m-5 3 5 2m8-5 5-2m-5 7 5-2'/%3E%3C/svg%3E");
+  --dialog-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 16h22m-8-8 8 8-8 8'/%3E%3C/svg%3E");
+  --dialog-camera: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.3' stroke-linejoin='round'%3E%3Cpath d='M3 10h7l2-4h8l2 4h7v16H3Z'/%3E%3Ccircle cx='16' cy='18' r='5'/%3E%3C/svg%3E");
+  --dialog-save: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 3v18m-6-6 6 6 6-6M5 22v7h22v-7'/%3E%3C/svg%3E");
+}
+
+/* A continuous vignette gives type contrast without drawing a panel-shaped slab. */
+#birthday-ui.manor-ui:has(#panel:where(:not([hidden]):not(.island-walkbook-panel):not(.photo-compose-panel)))::before {
+  content: ''; position: fixed; inset: 0; z-index: 65; pointer-events: none;
+  background: linear-gradient(270deg, #1d1915ed 0%, #201c18d6 29%, #201c1870 55%, #201c1810 100%);
+}
+#birthday-ui.manor-ui:has(#panel.memorial-panel:not([hidden]))::before {
+  background: radial-gradient(ellipse at center, #211d18eb 0%, #211d18d9 40%, #211d1899 76%, #211d1855 100%);
+}
+#birthday-ui.manor-ui:has(#paused:not([hidden]))::before,
+#birthday-ui.manor-ui:has(#start:not([hidden]))::before {
+  content: ''; position: fixed; inset: 0; z-index: 75; pointer-events: none;
+  background: linear-gradient(90deg, #1c1915ed 0%, #201c18d9 26%, #241f1999 46%, #241f1929 76%, #241f1910 100%);
+}
+#birthday-ui.manor-ui:has(#paused:not([hidden])) > header,
+#birthday-ui.manor-ui:has(#start:not([hidden])) > header,
+#birthday-ui.manor-ui:has(#paused:not([hidden])) > footer,
+#birthday-ui.manor-ui:has(#start:not([hidden])) > footer { visibility: hidden; }
+
+#birthday-ui.manor-ui #paused,
+#birthday-ui.manor-ui #start.island-invitation {
+  z-index: 100; box-sizing: border-box; left: clamp(28px, 8vw, 150px); right: auto;
+  top: 50%; bottom: auto; transform: translateY(-50%);
+  width: min(410px, calc(100vw - 56px)); max-width: none;
+  max-height: calc(100dvh - 64px); overflow: auto; overscroll-behavior: contain;
+  padding: 8px 8px 12px; border: 0; border-radius: 0; background: none; box-shadow: none;
+  color: var(--dialog-ivory); text-shadow: 0 2px 12px #100e0b55;
+  scrollbar-width: thin; scrollbar-color: #d6b68170 transparent;
+}
+#birthday-ui.manor-ui #paused[hidden],
+#birthday-ui.manor-ui #start[hidden] { display: none; }
+#birthday-ui #paused .pause-eyebrow,
+#birthday-ui #start.island-invitation > small {
+  color: var(--dialog-gold); font-size: 10px; letter-spacing: .24em;
+}
+#birthday-ui #paused h2,
+#birthday-ui #start.island-invitation h2 {
+  font: 400 34px/1.5 'Songti SC', 'SimSun', Georgia, serif; letter-spacing: .07em;
+  margin: 18px 0 7px; color: var(--dialog-ivory);
+}
+#birthday-ui #paused .pause-note { font-size: 12px; color: var(--dialog-muted); margin: 0 0 30px; letter-spacing: .08em; }
+#birthday-ui #paused .pause-actions { display: grid; gap: 0; }
+#birthday-ui.manor-ui #paused button,
+#birthday-ui.manor-ui #start #begin {
+  display: flex; align-items: center; gap: 16px; width: 100%; min-height: 54px;
+  margin: 0; padding: 12px 2px; text-align: left;
+  background: none; border: 0; border-bottom: 1px solid var(--dialog-rule);
+  border-radius: 0; box-shadow: none; color: var(--dialog-ivory);
+  font-size: 14px; font-weight: 400; letter-spacing: .06em;
+  transition: color .16s, border-color .16s;
+}
+#birthday-ui.manor-ui #paused #resume { font-size: 18px; min-height: 64px; color: #ffe5b7; }
+#birthday-ui.manor-ui #paused button::before,
+#birthday-ui.manor-ui #start #begin::before {
+  content: ''; display: block; width: 27px; height: 27px; flex: 0 0 27px;
+  background: currentColor; mask: var(--dialog-icon, var(--dialog-play)) center / contain no-repeat;
+}
+#birthday-ui #paused #first-walk-help { --dialog-icon: var(--dialog-compass); }
+#birthday-ui #paused #whale-retry { --dialog-icon: var(--dialog-arrow); }
+#birthday-ui #paused .cg-replays { margin-top: 30px; padding-top: 0; border: 0; }
+#birthday-ui #paused .cg-replays p { margin: 0 0 10px; color: #d3c6b3; font-size: 10px; letter-spacing: .1em; }
+#birthday-ui.manor-ui #paused [data-cg] { font-size: 13px; min-height: 48px; }
+#birthday-ui.manor-ui #paused [data-cg]::before { width: 21px; height: 21px; flex-basis: 21px; color: #dabc8c; }
+#birthday-ui #paused [data-cg]::after { margin-left: auto; color: #dabc8c; font: italic 12px Georgia, serif; letter-spacing: .08em; }
+#birthday-ui #paused:not([hidden]) [data-cg=arrival]:not([hidden])::after { content: '01'; }
+#birthday-ui #paused:not([hidden]) [data-cg=night]:not([hidden])::after { content: '02'; }
+#birthday-ui #paused:not([hidden]) [data-cg=voyage]:not([hidden])::after { content: '03'; }
+#birthday-ui.manor-ui #paused button:disabled { opacity: .4; cursor: default; }
+#birthday-ui.manor-ui #paused button:hover:not(:disabled),
+#birthday-ui.manor-ui #start #begin:hover { color: #ffe0a1; border-color: #e9cc8fcc; background: none; box-shadow: none; }
+#birthday-ui.manor-ui #paused button:active:not(:disabled),
+#birthday-ui.manor-ui #start #begin:active { color: #ffffff; background: none; box-shadow: none; }
+
+#birthday-ui.manor-ui #start.island-invitation { width: min(460px, calc(100vw - 56px)); }
+#birthday-ui #start.island-invitation p { color: var(--dialog-muted); font-size: 13px; line-height: 1.9; }
+#birthday-ui #start .arrival-seal { width: 50px; height: 50px; margin: 0 5px 10px 16px; opacity: .8; }
+#birthday-ui #start .arrival-seal svg { stroke: #dfbf88; }
+#birthday-ui #start .cg-choice { color: #e6d8c0; font-size: 12px; }
+#birthday-ui #start .cg-choice input { accent-color: #bda174; }
+#birthday-ui #start .arrival-chapters { color: #dfd5c1; border-color: var(--dialog-rule); }
+#birthday-ui #start .arrival-chapters b { color: var(--dialog-gold); }
+
+/* Shared interaction chrome; keepsake pages and the antique atlas keep their own paper. */
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) {
+  background: none; border: 0; border-radius: 0; box-shadow: none;
+  color: var(--dialog-ivory); scrollbar-width: thin; scrollbar-color: #d6b68170 transparent;
+}
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) > h2 { color: var(--dialog-ivory); letter-spacing: .03em; }
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) > small { color: var(--dialog-gold); }
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) button:not(.bc-flick) {
+  background: none; color: var(--dialog-ivory); border: 0;
+  border-bottom: 1px solid var(--dialog-rule); border-radius: 0; box-shadow: none;
+}
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) button:not(.bc-flick):hover:not(:disabled),
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) button[aria-pressed=true]:not(.bc-flick) {
+  background: none; color: #ffe0a1; border-color: #e6c98bbb; box-shadow: none;
+}
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) button[aria-pressed=true]:not(.bc-flick) {
+  box-shadow: 0 2px 0 -1px #e6c98b;
+}
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) [data-action^=memory-]::before,
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) [data-action=close]::before {
+  content: ''; display: inline-block; width: 19px; height: 19px; margin-right: 8px; vertical-align: -4px;
+  background: currentColor; mask: var(--dialog-icon, var(--dialog-book)) center / contain no-repeat;
+}
+#birthday-ui #panel [data-action=close] { --dialog-icon: var(--dialog-arrow); }
+#birthday-ui #panel [data-action*=download],
+#birthday-ui #panel [data-action*=save] { --dialog-icon: var(--dialog-save); }
+#birthday-ui #panel [data-action^=memory-photo] { --dialog-icon: var(--dialog-camera); }
+#birthday-ui.manor-ui #panel .tiny-candle { background: linear-gradient(90deg, #bba88a, #f1e2c3, #b69b73); }
+#birthday-ui.manor-ui #panel textarea { background: #fff4df0a; color: var(--dialog-ivory); border: 1px solid #d4bc8966; border-radius: 2px; }
+#birthday-ui.manor-ui #panel textarea::placeholder { color: #d0c2ab; opacity: 1; }
+#birthday-ui #panel input[type=range] { accent-color: #d8b880; }
+#birthday-ui.manor-ui #panel .memorial-items article { border: 0; border-top: 1px solid var(--dialog-rule); border-radius: 0; }
+#birthday-ui.manor-ui #panel .memorial-book { color: #544735; text-shadow: none; }
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) .memorial-book button:not(.bc-flick) { color: #6b512f; border-color: #a48a6066; }
+#birthday-ui.manor-ui #panel:not(.island-walkbook-panel) .memorial-book button:not(.bc-flick):hover:not(:disabled) { color: #48361e; border-color: #7b602f; }
+#birthday-ui.manor-ui #panel .memorial-book small,
+#birthday-ui.manor-ui #panel .memory-marks { color: #80715b; }
+#birthday-ui.manor-ui #panel .album-page { color: #5b4c38; }
+#birthday-ui.manor-ui #panel .album-page p { color: #80715b; }
+#birthday-ui.manor-ui #panel.photo-compose-panel {
+  background: linear-gradient(0deg, #201b18d9, #201b1899 65%, #201b1800); padding-top: 18px;
+}
+#birthday-ui.manor-ui #panel .photo-toolbar .photo-shutter { color: #ffe4b4; border: 1px solid #d8bc87aa; border-radius: 2px; }
+#birthday-ui.manor-ui #panel.island-walkbook-panel .quest-journal-current button {
+  background: transparent; border: 1px solid #ad906366; border-radius: 2px; color: #77552b; box-shadow: none;
+}
+#birthday-ui.manor-ui #panel.island-walkbook-panel .quest-journal-current button:hover { background: #bba07016; color: #50391e; border-color: #917044; }
+
+#birthday-ui.manor-ui #today-invitation {
+  background: radial-gradient(ellipse, #241f19c9, #241f1999 45%, transparent 75%);
+  color: var(--dialog-ivory); border: 0; border-radius: 0; box-shadow: none; padding: 24px 30px;
+}
+#birthday-ui #today-invitation small { color: var(--dialog-gold); }
+#birthday-ui.manor-ui #today-invitation button,
+#birthday-ui.manor-ui #today-invitation #today-later {
+  color: var(--dialog-ivory); background: none; border: 0; border-bottom: 1px solid var(--dialog-rule); border-radius: 0; box-shadow: none;
+}
+
+@media (max-width: 760px) {
+  #birthday-ui.manor-ui:has(#panel:where(:not([hidden]):not(.island-walkbook-panel):not(.photo-compose-panel)))::before {
+    background: radial-gradient(ellipse at center, #211d18ed, #211d18d4 55%, #211d1855);
+  }
+}
+@media (max-height: 620px) {
+  #birthday-ui.manor-ui #paused, #birthday-ui.manor-ui #start.island-invitation {
+    left: 6vw; width: min(470px, 88vw); max-height: calc(100dvh - 32px); padding: 6px 8px 10px;
+  }
+  #birthday-ui #paused h2, #birthday-ui #start.island-invitation h2 { font-size: 27px; margin: 10px 0 4px; }
+  #birthday-ui #paused .pause-note { margin-bottom: 15px; }
+  #birthday-ui.manor-ui #paused #resume { min-height: 52px; font-size: 16px; }
+  #birthday-ui.manor-ui #paused button { min-height: 44px; padding: 8px 2px; }
+  #birthday-ui #paused .cg-replays { margin-top: 18px; }
+  #birthday-ui #start.island-invitation p { font-size: 12px; margin: 8px 0; }
+}
+@media (max-height: 400px) and (min-width: 520px) {
+  #birthday-ui.manor-ui:has(#paused:not([hidden]))::before { background: linear-gradient(90deg, #1c1915ed, #201c18d9 70%, #241f19aa); }
+  #birthday-ui.manor-ui #paused { width: calc(88vw - 16px); display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
+  #birthday-ui #paused .pause-eyebrow, #birthday-ui #paused h2, #birthday-ui #paused .pause-note { grid-column: 1 / -1; }
+  #birthday-ui #paused .cg-replays { margin: 0; align-self: center; }
+  #birthday-ui #paused .cg-replays p { font-size: 9px; margin: 0 0 5px; }
+  #birthday-ui.manor-ui #paused [data-cg] { font-size: 11px; gap: 8px; }
+  #birthday-ui.manor-ui #paused[hidden] { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #birthday-ui.manor-ui #paused button, #birthday-ui.manor-ui #start #begin { transition: none; }
+}

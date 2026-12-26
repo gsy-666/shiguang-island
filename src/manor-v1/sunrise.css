@@ -1,0 +1,30 @@
+/* The ocean and actual dawn sky are the scene; the copy floats below the horizon. */
+#birthday-ui.manor-ui #sunrise-curtain{position:fixed;inset:0;z-index:74;background:#0b1420;pointer-events:none}
+#birthday-ui.manor-ui #sunrise-curtain[hidden]{display:none!important}
+#birthday-ui.manor-ui:has(#panel.sunrise-panel:not([hidden]))::before{background:linear-gradient(0deg,#0b182954,transparent 45%);pointer-events:none}
+#birthday-ui.manor-ui #panel.sunrise-panel:not(.island-walkbook-panel){position:fixed;left:clamp(24px,5vw,88px);right:auto;top:auto;bottom:clamp(28px,6vh,70px);transform:none;box-sizing:border-box;width:min(580px,calc(100vw - 48px));max-width:580px;max-height:calc(100dvh - 48px);margin:0;padding:0;overflow:visible;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;text-align:left;color:#fff2d9;text-shadow:0 1px 3px #152638,0 0 14px #1526389c;pointer-events:none}
+#birthday-ui.manor-ui.manor-sunrise>header,#birthday-ui.manor-ui.manor-sunrise>footer{visibility:hidden}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-heading{display:grid;grid-template-columns:42px 1fr;column-gap:14px;align-items:center;margin:0 0 22px}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-heading svg{grid-row:1/3;width:42px;height:42px;overflow:visible;filter:drop-shadow(0 1px 3px #183045)}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-orbit{stroke-dasharray:138.23;stroke-dashoffset:calc(138.23 * (1 - var(--sunrise-progress,0)));stroke-width:.65;opacity:.45;transform:rotate(-90deg);transform-origin:center}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-heading small{font-size:10px;letter-spacing:.18em;color:#ffe6b5;line-height:1.6}
+#birthday-ui.manor-ui #panel.sunrise-panel h2{font:400 18px/1.7 'Songti SC','SimSun',Georgia,serif;letter-spacing:.12em;margin:0;color:inherit}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-copy p{max-width:560px;margin:0;color:inherit;font-weight:400}
+#birthday-ui.manor-ui #panel.sunrise-panel #sunrise-line{font:400 clamp(22px,2vw,29px)/1.7 'Songti SC','SimSun',Georgia,serif;letter-spacing:.06em}
+#birthday-ui.manor-ui #panel.sunrise-panel #sunrise-note{min-height:2em;margin:8px 0 24px;font-size:14px;line-height:1.9;letter-spacing:.035em;color:#f8ead3}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-actions{display:flex;gap:26px;align-items:center;flex-wrap:wrap;pointer-events:auto}
+#birthday-ui.manor-ui #panel.sunrise-panel button{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin:0;padding:6px 0;background:none;border:0;border-bottom:1px solid #f0d5a250;border-radius:0;box-shadow:none;color:#fff0cf;font-family:inherit;font-size:12px;font-weight:400;line-height:1.7;letter-spacing:.04em;text-shadow:inherit;pointer-events:auto;cursor:pointer}
+#birthday-ui.manor-ui #panel.sunrise-panel button:before,#birthday-ui.manor-ui #panel.sunrise-panel button:after{display:none}
+#birthday-ui.manor-ui #panel.sunrise-panel button:hover{color:#ffe3a8;border-bottom-color:#ffe3a8;background:none;box-shadow:none}
+#birthday-ui.manor-ui #panel.sunrise-panel button:focus-visible{outline:1px solid #ffe3a8;outline-offset:5px}
+#birthday-ui.manor-ui #panel.sunrise-panel button kbd{font-family:inherit;font-size:10px;line-height:1.5;color:inherit;opacity:.72;border:1px solid #f5dfb96b;padding:0 4px;border-radius:3px;background:none}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-footnote{display:block;margin-top:14px;font-size:10px;letter-spacing:.05em;line-height:1.7;color:#f3e8d5;opacity:.85}
+#birthday-ui.manor-ui #panel.sunrise-panel[hidden]{display:none!important}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-coda[hidden]{display:none!important}
+#birthday-ui.manor-ui #panel.sunrise-panel.sunrise-coda-active .sunrise-heading,
+#birthday-ui.manor-ui #panel.sunrise-panel.sunrise-coda-active .sunrise-copy{display:none}
+#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-coda{position:fixed;left:50%;top:43%;transform:translate(-50%,-50%);width:min(86vw,900px);text-align:center;pointer-events:none;color:#fff3dc;text-shadow:0 2px 6px #183142c9,0 0 24px #18314294}
+#birthday-ui.manor-ui #panel.sunrise-panel #sunrise-coda-title{margin:0;font:400 clamp(32px,4.8vw,66px)/1.7 'Island Letter Calligraphy','KaiTi','STKaiti','Songti SC',serif;letter-spacing:.12em}
+#birthday-ui.manor-ui #panel.sunrise-panel #sunrise-coda-signature{margin:20px 0 0;font:400 clamp(20px,2.4vw,30px)/1.8 'Island Letter Calligraphy','KaiTi','STKaiti','Songti SC',serif;letter-spacing:.16em}
+@media(max-height:550px){#birthday-ui.manor-ui #panel.sunrise-panel{bottom:20px}#birthday-ui.manor-ui #panel.sunrise-panel .sunrise-heading{margin-bottom:12px}#birthday-ui.manor-ui #panel.sunrise-panel #sunrise-note{margin:5px 0 10px}}
+@media(prefers-reduced-motion:reduce){#birthday-ui.manor-ui #panel.sunrise-panel *{animation:none;transition:none}}

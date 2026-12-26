@@ -1,0 +1,70 @@
+#mobile-entry-advice {
+	box-sizing: border-box;
+	width: min(390px, calc(100vw - 40px));
+	max-height: calc(100vh - 32px);
+	max-height: calc(100dvh - 32px);
+	margin: auto;
+	padding: 28px;
+	border: 1px solid rgba(223, 199, 156, .4);
+	border-radius: 16px;
+	color: #f1e9dc;
+	background: linear-gradient(145deg, #202936, #131d2a);
+	box-shadow: 0 22px 80px rgba(0, 0, 0, .45);
+	font: 400 14px/1.75 var(--tw-font, system-ui, sans-serif);
+	overflow: auto;
+	overscroll-behavior: contain;
+	-webkit-font-smoothing: antialiased;
+}
+
+#mobile-entry-advice::backdrop { background: rgba(5, 11, 19, .78); }
+#mobile-entry-advice.mobile-entry-fallback { position: fixed; inset: 0; z-index: 2000; box-shadow: 0 0 0 100vmax rgba(5, 11, 19, .78); }
+#mobile-entry-advice .mobile-entry-brand { margin: 0 0 12px; color: #d3b98f; font-size: 11px; letter-spacing: .25em; }
+#mobile-entry-advice h2 { margin: 0 0 12px; color: #f7ecda; font: 400 26px/1.4 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif; letter-spacing: .12em; }
+#mobile-entry-description { margin: 0; color: #cbd1d9; line-height: 1.9; }
+#mobile-entry-advice .mobile-entry-actions { display: grid; gap: 10px; margin-top: 24px; }
+#mobile-entry-advice button {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 46px;
+	padding: 10px 14px;
+	border: 1px solid rgba(223, 199, 156, .35);
+	border-radius: 8px;
+	color: #e9dcc6;
+	background: transparent;
+	font: inherit;
+	letter-spacing: .035em;
+	cursor: pointer;
+	touch-action: manipulation;
+	-webkit-tap-highlight-color: transparent;
+}
+#mobile-entry-advice .mobile-entry-continue { border-color: #dfc9a6; color: #27303b; background: #dfc9a6; }
+#mobile-entry-advice .mobile-entry-continue span { margin-left: 6px; }
+#mobile-entry-advice button:active { opacity: .8; }
+#mobile-entry-advice button:disabled { opacity: .65; }
+#mobile-entry-advice button:focus-visible, #mobile-entry-advice textarea:focus-visible { outline: 2px solid #f5e2bf; outline-offset: 3px; }
+#mobile-entry-advice .mobile-entry-status { margin: 14px 0 0; color: #d4c6af; font-size: 12px; line-height: 1.6; }
+#mobile-entry-advice .mobile-entry-status:empty { display: none; }
+#mobile-entry-advice .mobile-entry-link { margin-top: 14px; color: #cbd1d9; font-size: 12px; }
+#mobile-entry-advice .mobile-entry-link[hidden] { display: none; }
+#mobile-entry-advice .mobile-entry-link:not([hidden]) { display: block; }
+#mobile-entry-advice textarea {
+	box-sizing: border-box;
+	display: block;
+	width: 100%;
+	margin-top: 7px;
+	padding: 9px 10px;
+	border: 1px solid rgba(223, 199, 156, .35);
+	border-radius: 6px;
+	color: #e9e2d7;
+	background: #0e1825;
+	font: 400 16px/1.55 var(--tw-font, system-ui, sans-serif);
+	resize: none;
+	user-select: text;
+	-webkit-user-select: text;
+}
+@media (max-height: 480px) {
+	#mobile-entry-advice { width: min(520px, calc(100vw - 40px)); padding: 18px 24px; }
+	#mobile-entry-advice .mobile-entry-brand { margin-bottom: 4px; }
+	#mobile-entry-advice h2 { margin-bottom: 8px; font-size: 22px; }
+	#mobile-entry-advice .mobile-entry-actions { grid-template-columns: 1fr 1fr; margin-top: 16px; }
+}

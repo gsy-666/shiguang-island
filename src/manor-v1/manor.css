@@ -1,0 +1,54 @@
+.manor-ui header{background:linear-gradient(90deg,rgba(28,40,40,.85),rgba(45,42,33,.55))}.manor-ui #outfit{display:inline-block;margin-right:1rem;color:#f5e5c0;font-size:.8rem}#birthday-ui.manor-ui #panel{position:absolute;right:3.8vw;left:auto;top:12vh;transform:none;bottom:auto;width:min(400px,42vw);max-height:76vh;overflow:auto;box-sizing:border-box;padding:22px 24px;border:1px solid rgba(231,211,163,.7);border-radius:18px;background:rgba(34,41,38,.94);color:#f8eed9;box-shadow:0 18px 65px #0008;z-index:66}#birthday-ui.manor-ui #panel[hidden]{display:none}.manor-ui #panel small{letter-spacing:.2em;color:#d4c399}.manor-ui #panel h2{font-family:serif;font-weight:500;font-size:1.75rem;margin:.5rem 0 1rem}.manor-ui #panel p{line-height:1.65}.manor-ui #panel button{display:inline-block;margin:.2rem;padding:.65rem .95rem;border:1px solid #c9ba93;background:#4a615b;color:#fffaef;border-radius:8px;cursor:pointer}.manor-ui #panel button:hover,.manor-ui #panel button[aria-pressed=true]{background:#907359}.manor-ui #panel button:disabled{opacity:.5;cursor:default}.manor-ui .manor-choices{display:flex;gap:.5rem}.manor-ui .manor-choices button{flex:1;text-align:left}.manor-ui .manor-choices strong,.manor-ui .manor-choices small{display:block}.manor-ui .manor-choices small{letter-spacing:0;font-size:.72rem;margin-top:.35rem}.manor-ui .manor-actions{display:flex;gap:.2rem;flex-wrap:wrap;margin:.8rem 0}.manor-ui #panel textarea{width:100%;box-sizing:border-box;margin-top:.7rem;padding:.6rem;background:#f5f1e6;color:#1f2928}.manor-ui #panel .manor-letter{white-space:pre-wrap}.manor-ui #hold-wish{width:100%;height:64px}.manor-ui #hint{max-width:360px}@media(max-width:760px){#birthday-ui.manor-ui #panel{left:4vw;right:4vw;width:auto;top:20vh}.manor-ui footer{font-size:.65rem}}
+
+/* A voluntary fireworks view keeps the sky clear; movement/look input returns control. */
+.manor-ui.manor-fireworks header h1{display:none}.manor-ui.manor-fireworks header{padding-top:10px;padding-bottom:10px;background:linear-gradient(180deg,#14232399,transparent)}.manor-ui.manor-fireworks #route,.manor-ui.manor-fireworks footer{visibility:hidden}
+@media(max-height:500px){#birthday-ui.manor-ui #panel{top:12vh;max-height:80vh;padding:12px 16px}.manor-ui #panel h2{font-size:1.35rem;margin:.35rem 0}.manor-ui #panel p{margin:.5rem 0}}
+
+#birthday-ui.manor-ui #stop-fireworks{display:none}#birthday-ui.manor-ui.manor-controls-blocked #touch-controls{visibility:hidden}
+@media(pointer:coarse){#birthday-ui.manor-ui #stick,#birthday-ui.manor-ui #touch-look{width:88px;height:88px;bottom:18px}#birthday-ui.manor-ui #stick{left:14px}#birthday-ui.manor-ui #stick i{left:30px;top:30px;width:28px;height:28px}#birthday-ui.manor-ui #touch-look{right:96px;font-size:10px}#birthday-ui.manor-ui #fast,#birthday-ui.manor-ui #interact{min-width:68px;min-height:44px;padding:9px;right:12px}#birthday-ui.manor-ui #fast{bottom:69px}#birthday-ui.manor-ui #interact{bottom:18px}#birthday-ui.manor-ui.manor-fireworks #stop-fireworks{display:block;position:absolute;right:12px;bottom:121px;min-height:44px;padding:9px}#birthday-ui.manor-ui #hint{bottom:125px;max-width:75vw;font-size:12px}#birthday-ui.manor-ui.manor-fireworks #hint{bottom:178px}}
+
+.manor-ui .header-actions{display:flex;gap:8px}.manor-ui .start-touch{display:none}
+#landscape-gate{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:24px;background:#102421f7;color:#f4efdf;text-align:center;font-family:"Microsoft YaHei",sans-serif;overscroll-behavior:none}
+#landscape-gate[hidden]{display:none}#landscape-gate>div{max-width:390px}#landscape-gate h2{font-size:24px;line-height:1.5}#landscape-gate p{line-height:1.8;font-size:14px;color:#d4ccbb}#landscape-gate .rotate-device{font-size:60px;display:block}#landscape-gate button{min-height:48px;padding:10px 18px;border:1px solid #c9ba93;border-radius:8px;background:#4a615b;color:#fffaef;font:inherit;margin:6px}#landscape-gate button[hidden]{display:none}#landscape-gate button:focus-visible{outline:3px solid #f4dc9c;outline-offset:4px}
+#birthday-ui #touch-controls{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#birthday-ui.manor-ui.manor-host-rotated #panel.memorial-book-panel{touch-action:auto}
+
+.manor-ui #panel .memorial-items{display:grid;grid-template-columns:1fr 1fr;gap:16px}.manor-ui .memorial-items article{border:1px solid #ccba9144;border-radius:12px;padding:16px}.manor-ui .memorial-items h3{margin-top:0;font-weight:500}.manor-ui .memorial-status:empty{display:none}.manor-ui .memorial-thumb{width:100%;max-height:180px;object-fit:cover;border-radius:6px}
+#birthday-ui.manor-ui #panel.memorial-panel{width:min(840px,92vw);left:50%;right:auto;top:50%;transform:translate(-50%,-50%);max-height:88dvh}
+.manor-ui .memorial-export{display:block;max-width:100%;max-height:55dvh;width:auto;height:auto;object-fit:contain;margin:auto;border-radius:8px}.manor-ui #panel article p{font-size:14px}
+@media(pointer:coarse){.manor-ui .start-touch{display:block}.manor-ui .start-desktop{display:none}.manor-ui .header-actions button{padding:9px 12px;min-height:44px}.manor-ui #panel button{min-height:44px}}
+@media(max-width:760px){#birthday-ui.manor-ui #panel.memorial-panel{width:94vw;padding:16px;max-height:90dvh}.manor-ui #panel .memorial-items{grid-template-columns:1fr;gap:8px}.manor-ui .memorial-items article{padding:12px}.manor-ui .memorial-thumb{max-height:140px}.manor-ui #start{padding:20px;width:calc(100% - 64px);max-height:86dvh;overflow:auto}.manor-ui header h1{font-size:16px}.manor-ui header small{font-size:9px;letter-spacing:1px}.manor-ui header>div:first-child{max-width:61%}}
+
+#birthday-ui.manor-ui #panel.memorial-panel{max-width:none}.manor-ui #panel .bc-stage{height:min(40dvh,360px)}.manor-ui #panel .bc-heading{margin:0 0 4px}.manor-ui #panel .bc-meta{margin:0 0 8px}.manor-ui #panel .bc-hint{margin:12px 0 8px}.manor-ui #memory-card-status{margin:.7rem 0;font-size:13px}.manor-ui #memory-card-status:empty{display:none}
+@media(max-width:760px){.manor-ui #panel .bc-stage{height:min(34dvh,290px)}.manor-ui #panel .bc-hint{font-size:11px}.manor-ui #panel .bc-heading{font-size:1.4rem}}
+
+#birthday-ui.manor-ui button[hidden]{display:none!important}#birthday-ui.manor-ui .header-actions button{white-space:nowrap;min-width:60px}
+@media(max-width:760px){#birthday-ui.manor-ui .header-actions{flex-shrink:0}#birthday-ui.manor-ui .header-actions button{padding:9px 12px;font-size:13px}#birthday-ui.manor-ui header>div:first-child{min-width:0;max-width:calc(100% - 140px)}#birthday-ui.manor-ui header small{font-size:9px;letter-spacing:1px}#birthday-ui.manor-ui header h1{font-size:15px;line-height:1.35}}
+
+@media(orientation:landscape) and (max-height:540px){
+ .manor-ui header{padding:8px 14px;gap:8px}.manor-ui header h1{font-size:14px;margin:2px 0}.manor-ui header small{font-size:9px;letter-spacing:1px}.manor-ui #route{top:64px;left:14px;padding:8px 12px;font-size:11px}.manor-ui footer{display:none}.manor-ui #start{width:min(600px,90vw);max-height:calc(100dvh - 80px);padding:16px 22px}.manor-ui #start h2{margin:6px 0;font-size:23px}.manor-ui #start p{margin:7px 0;font-size:12px}
+ #birthday-ui.manor-ui #panel.memorial-panel{top:64px;transform:translateX(-50%);width:calc(100vw - 24px);max-height:calc(100dvh - 80px);padding:10px 14px}
+ #birthday-ui.manor-ui #panel.memorial-card-panel{display:grid;grid-template-columns:minmax(190px,1fr) minmax(255px,310px);gap:4px 12px;align-content:start;text-align:center}
+ .memorial-card-panel #memory-card-stage,.memorial-card-panel .birthday-card-viewer{display:contents}
+ #birthday-ui.manor-ui #panel.memorial-card-panel .bc-stage{grid-column:1;grid-row:1 / 9;height:calc(100dvh - 108px);min-height:180px;width:100%}
+ .memorial-card-panel .bc-heading,.memorial-card-panel .bc-meta,.memorial-card-panel .bc-hint,.memorial-card-panel .bc-controls,.memorial-card-panel .bc-status,.memorial-card-panel #memory-card-status,.memorial-card-panel .manor-actions{grid-column:2}
+ #birthday-ui .memorial-card-panel .bc-heading{margin:0;font-size:23px}#birthday-ui.manor-ui #panel.memorial-card-panel .bc-meta{margin:0;font-size:10px}#birthday-ui.manor-ui #panel.memorial-card-panel .bc-hint{margin:0;font-size:11px}#birthday-ui .memorial-card-panel #memory-card-status{margin:0;font-size:11px;line-height:1.4}
+ #birthday-ui.manor-ui #panel.memorial-card-panel .bc-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}#birthday-ui.manor-ui #panel.memorial-card-panel .bc-controls button{padding:8px 4px!important;min-height:44px;font-size:12px}.memorial-card-panel .manor-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:2px 0!important}.memorial-card-panel .manor-actions button{margin:0!important;font-size:12px;padding:8px 5px!important}
+ #birthday-ui.manor-ui #panel.memorial-panel:has(.memorial-export){display:grid;grid-template-columns:minmax(180px,1fr) minmax(235px,300px);gap:6px 14px;align-content:center}
+ .memorial-panel:has(.memorial-export)>.memorial-export{grid-column:1;grid-row:1 / 6;max-height:calc(100dvh - 110px);max-width:100%;margin:auto}
+ .memorial-panel:has(.memorial-export)>small,.memorial-panel:has(.memorial-export)>h2,.memorial-panel:has(.memorial-export)>p,.memorial-panel:has(.memorial-export)>.manor-actions{grid-column:2}
+ #birthday-ui .memorial-panel:has(.memorial-export)>p{font-size:12px;margin:0}.memorial-panel:has(.memorial-export)>.manor-actions{margin:0}
+ .manor-ui #panel .memorial-items{grid-template-columns:1fr 1fr}.manor-ui .memorial-thumb{max-height:110px}
+}
+
+
+
+/* Keep complete 44 px touch targets visible on short landscape phones. */
+@media(orientation:landscape) and (max-height:360px){
+ #birthday-ui.manor-ui #panel.memorial-card-panel{padding:8px 12px;gap:2px 10px}
+ #birthday-ui.manor-ui #panel.memorial-card-panel .bc-heading{font-size:20px;line-height:1.1;margin:0}
+ #birthday-ui.manor-ui #panel.memorial-card-panel .bc-meta{font-size:10px;line-height:1.2;margin:0}
+ #birthday-ui.manor-ui #panel.memorial-card-panel .bc-hint{font-size:10px;line-height:1.2;margin:0}
+ #birthday-ui.manor-ui #panel.memorial-card-panel .bc-status,#birthday-ui.manor-ui #panel.memorial-card-panel #memory-card-status{font-size:10px;line-height:1.2;margin:0}
+ #birthday-ui.manor-ui #panel.memorial-card-panel .manor-actions{grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:4px}
+}

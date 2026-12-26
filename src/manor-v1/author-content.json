@@ -1,0 +1,179 @@
+{
+  "id": "birthday-island-garden-v3",
+  "recipient": "XXX",
+  "sender": "关山月",
+  "theme": "XXX，我的小太阳",
+  "tagline": "给你留一座小岛，慢慢逛。",
+  "birthday": "",
+  "wish": "XXX，生日快乐。愿你新的一岁，吃好睡好，也常有值得期待的小事。",
+  "letter": "XXX，生日快乐。\n\n想了想，还是做了这座小岛，想请你来看看。这里有海、有花，屋里还留着一盏灯。\n\n你可以沿着海边走走，挑一包喜欢的花种，也可以坐下来看看海。屋里有蛋糕，什么时候想去都可以；等天黑，再抬头看看星星。\n\n做的时候，我总在想，你走到这里会看到什么，又会在哪里多停一会儿。希望这座小岛里，能有一两个你喜欢的角落。\n\n新的一岁，愿你有想做的事，也有可以安心休息的时间。高兴的时候尽情高兴，不开心的时候，也不必急着把心情收拾好。\n\n生日愿望不用说出来，留给自己就好。希望今天的海风、蛋糕和烟花，能给你带来一点开心。\n\n——关山月",
+  "giftTitle": "一张快乐兑换券",
+  "giftNote": "如果哪天你有空，我们可以一起吃点喜欢的东西、散散步，或者看场电影。\n不用着急，等你想去的时候再说。",
+  "futureNote": "XXX，往后的日子不用着急。\n累了就歇一会儿，也愿你常常遇见让你笑的小事。\n\n——关山月",
+  "photos": [
+    {
+      "src": "",
+      "caption": "把一张值得记住的照片，放在这里。"
+    },
+    {
+      "src": "",
+      "caption": "这一页，留给一件你们都记得的小事。"
+    },
+    {
+      "src": "",
+      "caption": "未来，还有很多值得记录的瞬间。"
+    }
+  ],
+  "messages": [
+    {
+      "from": "第一封来信",
+      "text": "新的一岁，希望你忙的时候有空歇一歇，闲下来的时候，也有喜欢的事可以做。生日快乐。\n\n——关山月"
+    },
+    {
+      "from": "第二封来信",
+      "text": "希望你想吃的东西都能吃到，盼着的事情也有好消息。今天要是什么都不想做，就好好休息。\n\n——关山月"
+    },
+    {
+      "from": "第三封来信",
+      "text": "这座岛不大，不过可以走得慢一点。哪天想看看海了，就再回来坐坐。\n\n——关山月"
+    }
+  ],
+  "audio": "",
+  "audioName": "",
+  "voiceMoments": {
+    "arrival": {
+      "src": "",
+      "text": ""
+    },
+    "letter": {
+      "src": "",
+      "text": ""
+    },
+    "epilogue": {
+      "src": "",
+      "text": ""
+    }
+  },
+  "giftMode": false,
+  "cinematics": {
+    "enabled": false
+  },
+  "music": {
+    "outdoor": "outdoor-song",
+    "indoorDefault": "birthday-song",
+    "tracks": [
+      {
+        "id": "outdoor-song",
+        "title": "海风与月光 · 内置器乐",
+        "src": "",
+        "asset": "",
+        "mode": "procedural",
+        "credit": "内置 Web Audio 原创程序化器乐（MIT）。如需替换，请将音频文件放入 public/manor-v1/ 并配置 asset 或 src。"
+      },
+      {
+        "id": "birthday-song",
+        "title": "星夜八音盒 · 内置器乐",
+        "src": "",
+        "asset": "",
+        "mode": "procedural",
+        "credit": "内置 Web Audio 原创程序化八音盒（MIT）。如需替换，请将音频文件放入 public/manor-v1/ 并配置 asset 或 src。"
+      }
+    ]
+  },
+  "souvenir": {
+    "title": "星空为你庆祝的夜晚",
+    "source": "拾光岛 · 观星台",
+    "description": "今晚的星空，也为你庆祝过。"
+  },
+  "epilogueLetter": "【待作者填写：在这里写一段适合派对结束后慢慢读的小话。不会自动编造你们的共同经历。】",
+  "secretLetter": "【待作者填写：这里留给一段藏在树影里的话。不会自动引用愿望，也不会编造共同经历。】",
+  "shop": {
+    "enabled": true,
+    "name": "拾光小店",
+    "signText": "今天不营业。\n寿星除外。",
+    "drinks": [
+      {
+        "id": "star-tide",
+        "name": "星潮",
+        "description": "像夜色落进海面之前，留下的一点颜色。",
+        "enabled": true,
+        "visual": {
+          "shape": "highball",
+          "top": "#d52b68",
+          "bottom": "#5ecae0"
+        }
+      },
+      {
+        "id": "huaiche",
+        "name": "怀澈",
+        "description": "这一杯，名字很早以前就有了。",
+        "enabled": true,
+        "visual": {
+          "shape": "rocks",
+          "top": "#e98d9f",
+          "bottom": "#dce6d7"
+        }
+      },
+      {
+        "id": "mist-shore",
+        "name": "雾汀",
+        "description": "像清晨海边还没有散掉的薄雾。",
+        "enabled": true,
+        "visual": {
+          "shape": "fluted",
+          "top": "#20bccd",
+          "bottom": "#d5e9df"
+        }
+      }
+    ],
+    "boxes": [
+      {
+        "id": "A",
+        "color": "#eee6cf",
+        "ribbon": "#829b7f",
+        "rewardId": "paw-charm"
+      },
+      {
+        "id": "B",
+        "color": "#f4dfdc",
+        "ribbon": "#c38392",
+        "rewardId": "star-charm"
+      },
+      {
+        "id": "C",
+        "color": "#344863",
+        "ribbon": "#d7b96f",
+        "rewardId": "tiny-cake"
+      }
+    ],
+    "rewards": [
+      {
+        "id": "paw-charm",
+        "name": "一只软软的猫爪",
+        "description": "小小的爪印，带着一点晒过太阳的暖意。"
+      },
+      {
+        "id": "star-charm",
+        "name": "口袋里的星光",
+        "description": "留一颗小星星，陪你走一段路。"
+      },
+      {
+        "id": "tiny-cake",
+        "name": "小小生日蛋糕",
+        "description": "把今天的一点甜，留在身边。"
+      }
+    ],
+    "display": {
+      "drink": [
+        -1.02,
+        1.1,
+        -7.57
+      ],
+      "trinket": [
+        0.98,
+        1.1,
+        -7.67
+      ]
+    }
+  }
+}

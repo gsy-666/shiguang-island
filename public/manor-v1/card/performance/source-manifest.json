@@ -1,0 +1,86 @@
+{
+  "source": "birthday-card",
+  "originalHandBytes": 35135240,
+  "runtimeHandBytes": 2593004,
+  "originalHandSHA256": "637890a5174806fad689c74baa8d9b48dfd6edfb0910cba97246c39892d3ff06",
+  "runtimeHandSHA256": "3e0e25759462d0ed83855a44d3a9631081ee085b8ea8fc8c57ff30c2bb52b3ad",
+  "method": "Only embedded image bufferViews resampled to max1024 JPEG quality92; geometry/accessors/indices/UV/weights/joints/inverse bind/rest transforms unchanged. Original source is read-only. Native WebGPU skinning uses approved V3 pose/tip anchors.",
+  "images": [
+    {
+      "image": "texture_pbr_20250901_normal",
+      "originalDimensions": [
+        4096,
+        4096
+      ],
+      "runtimeDimensions": [
+        1024,
+        1024
+      ],
+      "runtimeBytes": 187370
+    },
+    {
+      "image": "texture_pbr_20250901",
+      "originalDimensions": [
+        4096,
+        4096
+      ],
+      "runtimeDimensions": [
+        1024,
+        1024
+      ],
+      "runtimeBytes": 213683
+    },
+    {
+      "image": "texture_pbr_20250901_metallic-texture_pbr_20250901_roughness",
+      "originalDimensions": [
+        4096,
+        4096
+      ],
+      "runtimeDimensions": [
+        1024,
+        1024
+      ],
+      "runtimeBytes": 188230
+    }
+  ],
+  "sources": [
+    {
+      "file": "birthday-card\\card.glb",
+      "sha256": "77e8fcc27b9e00c93230841e09105ebc30d2117f11d2a23a2793b0c2f0dbe2ce"
+    },
+    {
+      "file": "birthday-card\\approved-performance\\RIG.json",
+      "sha256": "d7125fe0d6f2a9b4775409ac22493191cdeb946cede313f9a665781cbf966be4"
+    },
+    {
+      "file": "birthday-card\\approved-performance\\accepted-grip.json",
+      "sha256": "83f7045e7146862a51c11fca75a50c788d87a07acb93d9dea01e56040697f122"
+    },
+    {
+      "file": "birthday-card\\approved-performance\\revised-sound-at-contact.wav",
+      "sha256": "945f87df186114e4247dd47ac5d14f8090a21ad0fbe5c9545d9ac54d00ef2a46"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "card.glb",
+      "bytes": 23668,
+      "sha256": "77e8fcc27b9e00c93230841e09105ebc30d2117f11d2a23a2793b0c2f0dbe2ce"
+    },
+    {
+      "file": "flick.wav",
+      "bytes": 80204,
+      "sha256": "945f87df186114e4247dd47ac5d14f8090a21ad0fbe5c9545d9ac54d00ef2a46"
+    },
+    {
+      "file": "pose.json",
+      "bytes": 2128,
+      "sha256": "a853f289cc4b818aef1899862faaacf40aa7341ea8fe6e1cbe5dca37f793e720"
+    },
+    {
+      "file": "right-hand-rig.glb",
+      "bytes": 2593004,
+      "sha256": "3e0e25759462d0ed83855a44d3a9631081ee085b8ea8fc8c57ff30c2bb52b3ad"
+    }
+  ]
+}

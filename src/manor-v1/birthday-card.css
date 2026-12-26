@@ -1,0 +1,29 @@
+.birthday-card-viewer{--bc-green:#365749;--bc-gold:#b8a778;width:100%;color:#f8eed9;text-align:center}
+.birthday-card-viewer .bc-heading{margin:0 0 4px;font-size:clamp(23px,4vw,29px);font-weight:600;letter-spacing:.06em}
+.birthday-card-viewer .bc-meta{margin:0 0 12px;color:#ccbda0;font-size:12px;letter-spacing:.09em}
+.birthday-card-viewer .bc-status{margin:8px 0;color:#e5dcc6;font-size:14px}
+.birthday-card-viewer .bc-stage{position:relative;display:flex;align-items:center;justify-content:center;height:clamp(230px,48dvh,480px);max-width:100%;perspective:1100px;cursor:grab;touch-action:none;user-select:none;outline:none}
+.birthday-card-viewer .bc-stage:focus-visible{outline:2px solid #8d9c83;outline-offset:5px;border-radius:12px}
+.birthday-card-viewer .bc-dragging{cursor:grabbing}
+.birthday-card-viewer .bc-object{--bc-subject-size:78.125%;--bc-shine:50%;--bc-parallax-x:0px;--bc-parallax-y:0px;position:relative;height:100%;aspect-ratio:2/3;transform-style:preserve-3d;transition:transform .42s ease;will-change:transform}
+.birthday-card-viewer .bc-dragging .bc-object{transition:none}
+.birthday-card-viewer .bc-face{position:absolute;inset:0;border-radius:10px;background:#f4efdf;box-shadow:0 16px 34px #263d392e,0 1px 2px #fff8,0 0 0 1px #bda7798c;backface-visibility:hidden;overflow:hidden}
+.birthday-card-viewer .bc-front{transform:translateZ(1px)}
+.birthday-card-viewer .bc-back{transform:rotateY(180deg) translateZ(1px)}
+.birthday-card-viewer .bc-layer{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
+.birthday-card-viewer .bc-subject{inset:auto;left:50%;top:50%;width:var(--bc-subject-size);height:var(--bc-subject-size);transform:translate(calc(-50% + var(--bc-parallax-x)),calc(-50% + var(--bc-parallax-y)))}
+.birthday-card-viewer .bc-pearl{position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,transparent 15%,#d4ccef12 33%,#fff5 45%,#d8efea20 52%,transparent 72%);background-size:200% 200%;background-position:var(--bc-shine) 50%;mix-blend-mode:soft-light;opacity:.6}
+.birthday-card-viewer .bc-back canvas{display:block;width:100%;height:100%}
+.birthday-card-viewer .bc-hint{margin:15px 0 10px;font-size:12px;color:#d4ccbb;line-height:1.6}
+.birthday-card-viewer .bc-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
+.birthday-card-viewer .bc-controls button{min-height:42px;margin:0!important;padding:9px 15px!important;border:1px solid #b5b59e!important;border-radius:8px!important;background:#faf8ef!important;color:#3e604f!important;font:inherit;font-size:13px;cursor:pointer}
+.birthday-card-viewer .bc-controls button:disabled{opacity:.5;cursor:wait}
+.birthday-card-viewer .bc-controls button:focus-visible{outline:2px solid #638c75;outline-offset:3px}
+.birthday-card-viewer .bc-accessible{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:600px){.birthday-card-viewer .bc-stage{height:clamp(230px,43dvh,400px)}.birthday-card-viewer .bc-hint{font-size:11px;margin-top:11px}.birthday-card-viewer .bc-controls{gap:6px}.birthday-card-viewer .bc-controls button{padding:9px 12px!important}}
+@media(max-height:500px){.birthday-card-viewer .bc-stage{height:210px}.birthday-card-viewer .bc-meta{margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){.birthday-card-viewer .bc-object{transition:none}}
+.birthday-card-viewer .bc-gpu{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.birthday-card-viewer .bc-native .bc-object{visibility:hidden}
+.birthday-card-viewer .bc-controls button[hidden]{display:none!important}
+.birthday-card-viewer .bc-controls button{touch-action:manipulation}

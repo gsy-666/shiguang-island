@@ -1,0 +1,35 @@
+#birthday-ui .journey-return-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:22px 0 12px;padding-top:18px;border-top:1px solid #d5bb8255}
+#birthday-ui .journey-return-actions[hidden]{display:none!important}
+#birthday-ui .journey-return-actions button{display:inline-flex;align-items:center;gap:12px;min-height:48px;background:none!important;box-shadow:none;border:0;border-radius:0;padding:7px 0;color:#f3e3bd;text-align:left;font:400 15px/1.5 'Island Letter Serif','Songti SC','SimSun',serif;cursor:pointer}
+#birthday-ui .journey-return-actions svg{width:26px;height:26px;flex:none}
+#birthday-ui .journey-return-actions button::before{content:none}
+#birthday-ui .journey-return-actions small{display:block;font:400 11px/1.6 system-ui,sans-serif;color:#d8cdb8;margin-top:3px;letter-spacing:0}
+#birthday-ui .journey-return-actions .journey-restart-link{font:400 12px/1.6 system-ui,sans-serif;color:#c6bda9;text-decoration:underline;text-underline-offset:5px}
+#journey-return-dialog{box-sizing:border-box;position:fixed;inset:0;width:min(560px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:32px 40px;border:1px solid #d9bd7b66;border-radius:3px;color:#f7efdf;background:linear-gradient(135deg,#1d2330fa,#181c26fa);box-shadow:0 22px 80px #0008;overflow:auto;overscroll-behavior:contain;font:400 15px/1.8 'Island Letter Serif','Songti SC','SimSun',serif}
+#journey-return-dialog::backdrop{background:#080c16ad}
+#journey-return-dialog *{box-sizing:border-box}
+#journey-return-dialog [hidden]{display:none!important}
+#journey-return-dialog h2{font:400 34px/1.5 'Island Letter Calligraphy','KaiTi','STKaiti',serif;letter-spacing:.12em;color:#ffedc8;margin:16px 0}
+#journey-return-dialog small{font:400 11px/1.7 system-ui,sans-serif;letter-spacing:.15em;color:#d9be8d}
+#journey-return-dialog .journey-envelope-art svg{display:block;width:100%;max-height:210px;stroke:#e4c493;stroke-width:1.1;filter:drop-shadow(0 3px 10px #100e0b80)}
+#journey-return-dialog .journey-replay-envelope{text-align:center}
+#journey-return-dialog .journey-replay-envelope>p{letter-spacing:.15em;color:#dacdb5}
+#journey-return-dialog button{min-height:48px;font:400 15px/1.7 'Island Letter Serif','Songti SC','SimSun',serif;border:0;border-radius:0;padding:10px 0;background:none;color:#f6e4be;box-shadow:none;cursor:pointer;touch-action:manipulation}
+#journey-return-dialog button[data-journey-action="unseal"],#journey-return-dialog button[data-journey-action="film"]{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #d9bd7b66;border-bottom:1px solid #d9bd7b66;margin:20px 0}
+#journey-return-dialog button:hover{color:#fff5df}
+#journey-return-dialog button:focus-visible{outline:2px solid #f1d69e;outline-offset:4px}
+#journey-return-dialog button:disabled{opacity:.5;cursor:wait}
+#journey-return-dialog .journey-replay-letter h2:focus{outline:none}
+#journey-return-dialog .journey-replay-body{white-space:pre-line;line-height:2.2;margin:24px 0}
+#journey-return-dialog .journey-replay-dedication{color:#e4c493}
+#journey-return-dialog .journey-replay-signature{text-align:right;color:#e4c493;font:400 23px/1.8 'Island Letter Calligraphy','KaiTi',serif}
+#journey-return-dialog .journey-replay-chapters{display:flex;flex-wrap:wrap;gap:8px 20px;color:#c6b591;font-size:12px;border-top:1px solid #d9bd7b44;margin-top:22px;padding-top:16px}
+#journey-return-dialog .journey-replay-note,#journey-return-dialog .journey-return-status{font:400 12px/1.8 system-ui,sans-serif;color:#c9c3b9;margin:16px 0 0}
+#journey-return-dialog .journey-return-status:empty{display:none}
+#journey-return-dialog .journey-return-back{font-size:13px;color:#cfbea0;border-bottom:1px solid #d9bd7b66;margin-top:6px}
+#journey-return-dialog .journey-reset-actions{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px}
+#journey-return-dialog .journey-reset-actions button{border-bottom:1px solid #d9bd7b66}
+#journey-return-dialog .journey-reset-confirm{color:#deb99c;font-size:13px}
+@media(max-width:620px),(max-height:620px){#journey-return-dialog{padding:22px 26px}#journey-return-dialog h2{font-size:29px}#journey-return-dialog .journey-envelope-art svg{max-height:135px}#journey-return-dialog .journey-replay-body{margin:16px 0}#birthday-ui .journey-return-actions{gap:8px 20px;margin-top:16px}}
+@media(prefers-reduced-motion:no-preference){#journey-return-dialog .journey-replay-letter:not([hidden]){animation:journey-letter-unfold .45s ease-out both}}
+@keyframes journey-letter-unfold{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}

@@ -1,0 +1,71 @@
+{
+  "id": "island-journey",
+  "version": "20261105-opensource",
+  "available": false,
+  "src": "",
+  "poster": "/ui/keyart-720.jpg",
+  "duration": 490.346,
+  "chapters": [
+    {
+      "time": 0,
+      "title": "致XXX · 登岛邀请"
+    },
+    {
+      "time": 69.001,
+      "title": "花间小事"
+    },
+    {
+      "time": 111.651,
+      "title": "沿海风到来"
+    },
+    {
+      "time": 117.814,
+      "title": "点亮生日蜡烛"
+    },
+    {
+      "time": 136.033,
+      "title": "一封来自月亮的信"
+    },
+    {
+      "time": 174.899,
+      "title": "二层八音盒"
+    },
+    {
+      "time": 182.8,
+      "title": "坐下看海"
+    },
+    {
+      "time": 214.597,
+      "title": "星夜与海上烟花"
+    },
+    {
+      "time": 262.237,
+      "title": "连起小太阳星座"
+    },
+    {
+      "time": 282.403,
+      "title": "夜航与出海"
+    },
+    {
+      "time": 319.444,
+      "title": "珊瑚海潜水"
+    },
+    {
+      "time": 346.579,
+      "title": "陪你去看鲸鱼"
+    },
+    {
+      "time": 390.749,
+      "title": "生日收藏卡"
+    },
+    {
+      "time": 416.333,
+      "title": "生日之后 · 尾声"
+    },
+    {
+      "time": 452.02,
+      "title": "陪你等一场日出"
+    }
+  ],
+  "sources": []
+}

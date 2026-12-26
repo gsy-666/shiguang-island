@@ -1,0 +1,50 @@
+/* Six points of light float on the real island sky. There is no card behind them. */
+#birthday-ui.manor-ui #panel.sun-constellation-panel:not(.island-walkbook-panel) button.sun-star,
+#birthday-ui.manor-ui #panel.sun-constellation-panel:not(.island-walkbook-panel) button.sun-star[aria-pressed=true]{border:0;border-radius:50%;box-shadow:none;background:none}
+#birthday-ui.manor-ui #constellation-curtain{position:fixed;inset:0;z-index:74;background:#07111e;pointer-events:none}
+#birthday-ui.manor-ui #constellation-curtain[hidden]{display:none!important}
+#birthday-ui.manor-ui:has(#panel.sun-constellation-panel:not([hidden]))::before{background:linear-gradient(0deg,#06101c77,transparent 35%,transparent 78%,#06101c36);pointer-events:none}
+#birthday-ui.manor-ui.manor-constellation>header,#birthday-ui.manor-ui.manor-constellation>footer{visibility:hidden}
+#birthday-ui.manor-ui #panel.sun-constellation-panel:not(.island-walkbook-panel){position:fixed;inset:0;transform:none;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:4px;box-sizing:border-box;width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:clamp(18px,4vh,40px) clamp(24px,5vw,80px);overflow:visible;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;color:#fff0ce;text-shadow:0 1px 4px #071222,0 0 16px #07122299;pointer-events:none;text-align:left}
+#birthday-ui.manor-ui #panel.sun-constellation-panel[hidden]{display:none!important}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-heading small{font-size:10px;letter-spacing:.16em;color:#ebd3a5}
+#birthday-ui.manor-ui #panel.sun-constellation-panel h2{margin:5px 0 4px;font:400 clamp(18px,2vw,25px)/1.5 'Songti SC','SimSun',Georgia,serif;letter-spacing:.1em;color:inherit}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-heading p{margin:0;font-size:11px;line-height:1.7;color:#e4ddd1}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-stage{position:relative;align-self:center;justify-self:center;width:min(56vh,560px,76vw);aspect-ratio:1;pointer-events:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke:#f7dda6;stroke-width:.35;stroke-linecap:round;filter:drop-shadow(0 0 4px #f4d19277)}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-links path{opacity:0;stroke-dasharray:1;stroke-dashoffset:1}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-link-glow{opacity:0;fill:#fff3d1;stroke:none;filter:drop-shadow(0 0 1.2px #ffe3a3)}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-finished{opacity:0}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-finished path,#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-orbit{stroke-dasharray:1;stroke-dashoffset:1}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-wave{opacity:0;stroke-width:.18;transform-origin:50px 50px}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-heart{fill:#fff1c6;stroke:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-heart{transform-origin:50px 50px;filter:drop-shadow(0 0 2px #ffe3a3)}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star{position:absolute;left:var(--star-x);top:var(--star-y);transform:translate(-50%,-50%);display:grid;place-items:center;min-width:48px;width:48px;height:48px;min-height:48px;padding:0;margin:0;border:0;border-radius:50%;background:none;box-shadow:none;opacity:1;cursor:pointer;pointer-events:auto;color:#e5e1d5;text-shadow:none;transition:filter .3s ease}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star:before,#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star:after{display:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star svg{display:block;width:44px;height:44px;overflow:visible;fill:none;stroke:currentColor;stroke-width:.7;filter:drop-shadow(0 0 4px #d4ddf099)}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star svg .sun-star-shape{fill:#e2e5db4d}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star-flare,#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star-sparks{opacity:0;transform-origin:22px 22px;pointer-events:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star-flare{stroke:#ffe6ae;stroke-width:.6}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star-sparks{fill:#fff1c6;stroke:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star .sun-star-core{fill:#fff4cf;stroke:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star-halo{opacity:0;stroke-width:.6}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star.is-next .sun-star-halo{opacity:.55;animation:sun-star-breathe 2.8s ease-in-out infinite}
+#birthday-ui.manor-ui #panel.sun-constellation-panel.sun-constellation-paused .sun-star-halo{animation-play-state:paused}
+#birthday-ui.manor-ui #panel.sun-constellation-panel.sun-constellation-reduced .sun-star-halo{animation:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star:hover,#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star:focus-visible{background:none;box-shadow:none;color:#fff4cf;outline:1px solid #ffe8b8;outline-offset:2px}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star.is-lit{color:#ffe3a3;cursor:default;filter:drop-shadow(0 0 6px #edbd60)}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-star:disabled{opacity:1;background:none;box-shadow:none;outline:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-ending{justify-self:center;text-align:center;max-width:640px;pointer-events:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel #sun-constellation-line{margin:0;font:400 clamp(20px,2.2vw,30px)/1.7 'Songti SC','SimSun',Georgia,serif;letter-spacing:.1em;color:#fff0cf}
+#birthday-ui.manor-ui #panel.sun-constellation-panel #sun-constellation-status{min-height:1.9em;margin:3px 0 9px;font-size:12px;line-height:1.9;letter-spacing:.045em;color:#e9ddc7}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-actions{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;pointer-events:auto}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-actions button{display:inline-flex;align-items:center;gap:9px;min-height:44px;margin:0;padding:5px 0;border:0;border-bottom:1px solid #f1d8a44d;border-radius:0;background:none;box-shadow:none;color:#f8e7c1;font-family:inherit;font-size:12px;font-weight:400;line-height:1.7;letter-spacing:.04em;cursor:pointer;text-shadow:inherit}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-actions button:before,#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-actions button:after{display:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-actions button:hover{border-bottom-color:#ffe8b8;color:#fff0cf;background:none;box-shadow:none}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-actions button:focus-visible{outline:1px solid #ffe8b8;outline-offset:5px}
+#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-actions button[hidden]{display:none!important}
+#birthday-ui.manor-ui #panel.sun-constellation-panel kbd{padding:0 4px;border:1px solid #e7d4ae66;border-radius:3px;background:none;color:inherit;font-family:inherit;font-size:10px;font-weight:400;opacity:.75}
+#birthday-ui.manor-ui #panel.sun-constellation-panel #sun-constellation-note{display:block;margin-top:10px;color:#e1d7c7;font-size:10px;line-height:1.8;letter-spacing:.04em}
+@keyframes sun-star-breathe{0%,100%{opacity:.28}50%{opacity:.75}}
+@media(max-height:600px){#birthday-ui.manor-ui #panel.sun-constellation-panel:not(.island-walkbook-panel){padding-top:16px;padding-bottom:16px}#birthday-ui.manor-ui #panel.sun-constellation-panel .sun-constellation-stage{width:min(44vh,58vw)}#birthday-ui.manor-ui #panel.sun-constellation-panel #sun-constellation-line{font-size:19px}#birthday-ui.manor-ui #panel.sun-constellation-panel #sun-constellation-status{margin:0;font-size:11px}#birthday-ui.manor-ui #panel.sun-constellation-panel #sun-constellation-note{margin-top:3px}}
+@media(prefers-reduced-motion:reduce){#birthday-ui.manor-ui #panel.sun-constellation-panel *{animation:none!important;transition:none!important}}

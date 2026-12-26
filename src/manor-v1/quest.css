@@ -1,0 +1,66 @@
+/* Quiet, warm HUD: scene-first typography and feathered contrast, no solid panels. */
+#birthday-ui.manor-ui header{top:0;left:0;right:0;padding:25px 30px;background:none;align-items:flex-start}
+#birthday-ui.manor-ui header h1{font:18px/1.5 'STSong','Songti SC','SimSun',serif;letter-spacing:.13em;margin:7px 0 0;color:#fff5df;text-shadow:0 1px 3px #201a16,0 0 12px #171813aa}
+#birthday-ui.manor-ui header small{font-size:9px;letter-spacing:.16em;color:#e6d7bc;text-shadow:0 1px 3px #171b18,0 0 10px #171813}
+#birthday-ui.manor-ui #route{top:118px;left:30px;width:262px;max-width:calc(100vw - 60px);box-sizing:border-box;padding:1px 0 0 17px;background:none;border:0;border-radius:0;box-shadow:none;isolation:isolate;text-shadow:0 1px 3px #201c18,0 0 9px #171c17c0}
+#birthday-ui.manor-ui #route:before{content:'';position:absolute;inset:-28px -32px -20px -32px;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 30% 42%,#211d1866 0%,#211d1838 38%,transparent 72%)}
+#birthday-ui.manor-ui #route:after{content:'';position:absolute;left:0;top:6px;bottom:9px;width:1px;pointer-events:none;background:linear-gradient(#e9cca580,#f0dfbe33 65%,transparent)}
+#birthday-ui #quest-chapter{display:flex;gap:7px;align-items:center;color:#e0c9a2;font-size:10px;letter-spacing:.05em;margin-bottom:8px}
+#birthday-ui #quest-chapter:before{content:'◇';font-size:13px;color:#f2d7a4}
+#birthday-ui #route #stage{display:block;font-weight:500;font-size:15px;line-height:1.7;color:#fff8e9;letter-spacing:.035em}
+#birthday-ui #route #direction{font-size:11px;line-height:1.7;color:#ece3d2;margin-top:6px}
+#birthday-ui #route #floor{display:none}
+#birthday-ui #walk-navigation{border:0;margin-top:9px;padding:0;font-size:11px;line-height:1.8;color:#f2deba;gap:9px}
+#birthday-ui .walk-arrow{font-size:23px;color:#f2d5a0}
+#birthday-ui #quest-help,#birthday-ui #journey-toggle{display:inline-block;border:0;background:none;color:#eee0c6;padding:4px 0;min-height:28px;font-size:10px;cursor:pointer;text-shadow:0 1px 3px #1a1c18,0 0 9px #171c17c0;border-radius:0}
+#birthday-ui #quest-help{margin:0 18px 0 0}#birthday-ui #journey-toggle{margin:0}
+#birthday-ui #quest-help:before{content:'↗';font-size:14px;margin-right:5px;color:#e8ca97}
+#birthday-ui #journey-toggle:after{content:'⌃';font-size:13px;margin-left:7px;color:#e8ca97}
+#birthday-ui .quest-route-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:9px;padding-top:5px;border-top:1px solid #f4dfb32b}
+#birthday-ui #route.journey-folded #quest-help{display:none}
+#birthday-ui #route.journey-folded .quest-route-actions{margin:0;padding:0;border:0}
+#birthday-ui #route.journey-folded #journey-toggle:after{content:'⌄'}
+#birthday-ui #route:has(#first-walk-tip:not([hidden])) #direction,#birthday-ui #route:has(#walk-navigation:not([hidden])) #direction{display:none}
+#birthday-ui.quest-at-target #walk-navigation{display:none}
+#birthday-ui #quest-help:hover,#birthday-ui #journey-toggle:hover{color:#ffe2ac;text-decoration:underline;text-underline-offset:5px;background:none}
+#birthday-ui.manor-ui #route.journey-folded{width:auto;padding:0 0 0 14px;background:none;border:0}
+#birthday-ui #first-walk-tip{position:relative;max-width:245px;border-top:1px solid #eddbc333;margin:10px 0 0;padding:9px 24px 0 0;color:#f3ecde}
+#birthday-ui #first-walk-tip>small{color:#dac8a6;font-size:9px;letter-spacing:.06em}
+#birthday-ui #first-walk-tip strong{display:none}
+#birthday-ui #first-walk-tip p{font-size:11px;line-height:1.8;margin:5px 0 0}
+#birthday-ui #first-walk-tip button{position:absolute;top:4px;right:-3px;min-height:28px;width:28px;padding:0;border:0;background:none;color:#ecd8b5;font-size:0;text-shadow:0 1px 4px #1b1c17}
+#birthday-ui #first-walk-tip button:before{content:'×';font:20px/1 Georgia,serif}
+#birthday-ui #quest-notice{position:absolute;left:50%;top:104px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;max-width:calc(100vw - 40px);padding:13px 30px;background:radial-gradient(ellipse,#241f1880,transparent 72%);border:0;box-shadow:none;border-radius:0;color:#f7e3bd;text-shadow:0 1px 4px #1c211b;pointer-events:none;z-index:62}
+#birthday-ui #quest-notice>span{font-size:30px}#birthday-ui #quest-notice small{display:block;font-size:10px;letter-spacing:.2em;color:#e3ccb0;margin-bottom:4px}#birthday-ui #quest-notice strong{font-size:15px;font-weight:400;white-space:nowrap}
+#birthday-ui #quest-notice[hidden]{display:none}
+#birthday-ui.manor-ui #hint{display:flex;justify-content:center;align-items:center;gap:7px;isolation:isolate;bottom:66px;max-width:min(460px,calc(100vw - 60px));box-sizing:border-box;padding:10px 18px;background:none;border:0;border-radius:0;box-shadow:none;color:#fff7e5;font-size:13px;line-height:1.75;text-shadow:0 1px 3px #191b17,0 0 12px #171813;pointer-events:none}
+#birthday-ui.manor-ui #hint:empty{display:none}
+#birthday-ui.manor-ui #hint:before{content:'';position:absolute;inset:-10px -30px;z-index:-1;background:radial-gradient(ellipse,#24201988 0%,#24201938 40%,transparent 72%);pointer-events:none}
+#birthday-ui.manor-ui #hint:after{content:'';position:absolute;bottom:0;width:35px;height:1px;left:calc(50% - 17px);background:#e5ca9770}
+#birthday-ui.manor-ui #hint kbd{display:grid;place-items:center;flex:0 0 29px;height:29px;margin-right:2px;border:1px solid #f6e7cbaf;border-radius:4px;background:#f3e5c721;box-shadow:inset 0 -2px #d5b37d38,0 2px 5px #171b1933;font:15px/1 Georgia,serif;color:#fff5df}
+#birthday-ui.manor-ui footer{font-size:10px;color:#e8dfce;text-shadow:0 1px 4px #151a15;opacity:.7}
+#birthday-ui.quest-taught footer{opacity:.45}
+#birthday-ui.quest-handoff #route,#birthday-ui.quest-handoff footer,#birthday-ui.quest-overlay #route,#birthday-ui.quest-overlay footer{visibility:hidden}
+#birthday-ui.quest-immersive header>div:first-child,#birthday-ui.quest-immersive #route,#birthday-ui.quest-immersive footer{visibility:hidden}
+#birthday-ui.quest-immersive #walkbook,#birthday-ui.quest-immersive #quiet-walk,#birthday-ui.quest-immersive #memories{display:none}
+#birthday-ui.quest-immersive header{background:none}
+/* Brief chapter/gift/boat guidance uses the same floating ink treatment. */
+#birthday-ui #chapter-handoff,#birthday-ui #journey-invitation{isolation:isolate;background:none;border:0;border-radius:0;box-shadow:none;color:#fff1d7;text-shadow:0 1px 3px #1d1c17,0 0 12px #1c201a}
+#birthday-ui #chapter-handoff:before,#birthday-ui #journey-invitation:before,#birthday-ui #private-cruise:before{content:'';position:absolute;inset:-20px -35px;z-index:-1;background:radial-gradient(ellipse,#211d1980 0%,#211d193d 42%,transparent 73%);pointer-events:none}
+#birthday-ui #chapter-handoff{bottom:92px;width:min(390px,calc(100% - 40px));padding:10px 18px;text-align:center}
+#birthday-ui #chapter-handoff small{font-size:9px;letter-spacing:.15em;color:#e2c69b}
+#birthday-ui #chapter-handoff h2{font:20px/1.5 'STSong','Songti SC','SimSun',serif;letter-spacing:.08em;margin:3px 0}
+#birthday-ui #chapter-handoff p{font-size:11px;line-height:1.7;color:#f2e9d8;margin:3px 0 9px}
+#birthday-ui #chapter-handoff>div{justify-content:center;gap:25px}
+#birthday-ui.manor-ui #chapter-handoff button,#birthday-ui.manor-ui #journey-invitation button{background:none;color:#f2debc;border:0;border-bottom:1px solid #e9c99466;border-radius:0;box-shadow:none;font-size:11px;padding:4px 0;min-height:30px}
+#birthday-ui.manor-ui #chapter-handoff button:hover,#birthday-ui.manor-ui #journey-invitation button:hover{color:#ffe8bc;border-color:#fff0c5}
+#birthday-ui #journey-invitation{padding:12px 16px}
+#birthday-ui #journey-invitation p{font-size:12px;color:#f5ead8}
+#birthday-ui #private-cruise{isolation:isolate;background:none!important;border-radius:0!important;color:#f6e7cc!important;text-shadow:0 1px 4px #171c18}
+#birthday-ui #cruise-status{font-size:12px;line-height:1.7}
+#birthday-ui #private-cruise button{background:none;border:0;border-bottom:1px solid #dcc49766;border-radius:0;color:#f2debd;padding:5px 6px;min-height:32px;font-size:11px;box-shadow:none;text-shadow:0 1px 3px #111a17}
+#birthday-ui #private-cruise button:hover{color:#ffe6b9;border-color:#f4ddae}
+@media(max-width:760px){#birthday-ui.manor-ui header{padding:14px 18px}#birthday-ui.manor-ui header>div:first-child{max-width:calc(100% - 245px)}#birthday-ui.manor-ui header h1{font-size:15px}#birthday-ui.manor-ui #route{left:18px;top:100px;width:245px}#birthday-ui.manor-ui #hint{font-size:12px}}
+@media(max-height:540px){#birthday-ui.manor-ui header{padding:8px 16px}#birthday-ui.manor-ui #route{top:76px;left:16px;width:230px;padding:0 0 0 13px;max-height:calc(100dvh - 160px);overflow:auto;scrollbar-width:thin;scrollbar-color:#dac7a477 transparent}#birthday-ui #quest-chapter{margin-bottom:4px;font-size:9px}#birthday-ui #route #stage{font-size:12px}#birthday-ui #route #direction{display:none}#birthday-ui #walk-navigation{margin-top:6px;font-size:10px}#birthday-ui #quest-notice{top:70px;padding:9px 16px}#birthday-ui #first-walk-tip{margin-top:6px;padding-top:5px}#birthday-ui #first-walk-tip p{font-size:10px;margin-top:3px}#birthday-ui .quest-route-actions{margin-top:4px;padding-top:2px}}
+@media(pointer:coarse){#birthday-ui #first-walk-tip{padding-right:38px}#birthday-ui #first-walk-tip button{width:38px;min-height:38px;top:1px}#birthday-ui #quest-help,#birthday-ui #journey-toggle{min-height:38px}#birthday-ui.manor-ui #hint{bottom:125px}#birthday-ui.manor-ui.manor-fireworks #hint{bottom:178px}}
+@media(prefers-reduced-motion:reduce){#birthday-ui *{scroll-behavior:auto}}
